@@ -1,0 +1,4145 @@
+{
+  "evidence_kind": "runtime observation",
+  "runtime_base": "0x7ffbfb3b0000",
+  "source_manifest": "evidence/recovered_cpp/clean/surfaces/manifest.json",
+  "descriptor_matching": "Exact module label, category below five, and callback RVA set matches manifest.",
+  "limits": [
+    "Descriptor layout inferred from recovered registry consumers.",
+    "Category display names are not inferred from numeric values.",
+    "No runtime setting value is asserted as an original source default.",
+    "All current/saved fields are observations; even bounds/labels are runtime metadata."
+  ],
+  "modules": [
+    {"module":"Streamer Mode","display_name":"Streamer Mode","show_help":true,"registration":"registered","implementation":"local_extension","descriptor_observations":[{"name":"Streamer Mode","description":"Hides your name in chat, scoreboard and other standard game text. Only changes what you see.","category_numeric":2,"callbacks":[],"metadata_pointer_slots":{}}],"settings":[]},
+    {
+      "module": "Strafe Helper", "display_name": "Strafe Priority", "show_help": true,
+      "registration": "registered",
+      "implementation": "local_extension",
+      "descriptor_observations": [{"name": "Strafe Helper", "description": "Uses the last pressed strafe key when both directions are held. Releasing it restores the other direction.", "category_numeric": 4, "callbacks": [], "metadata_pointer_slots": {}}],
+      "settings": []
+    },
+    {
+      "module": "Combo Counter", "display_name": "Combo Counter", "show_help": true, "setting_help": {"combo_timeout": "Sets how long the streak can continue without another hit."},
+      "registration": "registered",
+      "implementation": "local_extension",
+      "descriptor_observations": [{"name": "Combo Counter", "description": "Shows consecutive hits above your opponent, with colors that change as the combo grows.", "category_numeric": 2, "callbacks": [], "metadata_pointer_slots": {}}],
+      "settings": [
+        {"key": "size", "type": "number", "control": "number", "label": "Size", "format": "%.0f%%", "minimum_observation": {"value": 65}, "maximum_observation": {"value": 160}, "step_observation": {"value": 5}},
+        {"key": "height_offset", "type": "number", "label": "Height above name (blocks)", "format": "%.2f", "step": 0.05,
+         "minimum_observation": {"value": 0}, "maximum_observation": {"value": 3}},
+        {"key": "combo_timeout", "type": "number", "control": "number", "label": "Combo timeout (ms)", "format": "%.0f ms", "minimum_observation": {"value": 600}, "maximum_observation": {"value": 3000}, "step_observation": {"value": 50}}
+      ]
+    },
+    {
+      "module": "Hit Particles", "display_name": "Hit Sparks",
+      "registration": "registered",
+      "implementation": "local_extension",
+      "descriptor_observations": [{"name": "Hit Particles", "description": "Adds sharpness-style particles when you attack an entity.", "category_numeric": 2, "callbacks": [], "metadata_pointer_slots": {}}],
+      "settings": [
+        {"key": "amount", "type": "number", "control": "number", "label": "Particles per hit", "format": "%.0f", "minimum_observation": {"value": 1}, "maximum_observation": {"value": 40}, "step_observation": {"value": 1}}
+      ]
+    },
+    {
+      "module": "Aim Assist", "display_name": "Aim Assist", "show_help": true, "setting_help": {"mode": "Chooses how the camera follows your target.", "range": "Limits how close or far a target can be for camera assistance.", "fov": "Limits assistance to targets within this angle from your crosshair."},
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2e8cc0",
+          "name": "Aim Assist",
+          "description": "Gently guides your camera toward a target without attacking for you.",
+          "category_numeric": 0,
+          "callbacks": [
+            {
+              "event": 1,
+              "rva": "0x2b200",
+              "priority_signed": 0
+            },
+            {
+              "event": 5,
+              "rva": "0x2b5b0",
+              "priority_signed": 0
+            },
+            {
+              "event": 13,
+              "rva": "0x2b610",
+              "priority_signed": -100
+            },
+            {
+              "event": 18,
+              "rva": "0x2b630",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "choice",
+          "key": "mode",
+          "setting_rva": "0x2e8ff0",
+          "type": "choice",
+          "label": "Mode",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "primary_text": null,
+          "secondary_text": "Mode",
+          "option_count": 4,
+          "options": [
+            {
+              "value": 0,
+              "label": "Regular"
+            },
+            {
+              "value": 1,
+              "label": "Linear"
+            },
+            {
+              "value": 2,
+              "label": "Lock-on"
+            },
+            {
+              "value": 3,
+              "label": "Silent"
+            }
+          ],
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "number",
+          "key": "hor_speed",
+          "setting_rva": "0x2e8f20",
+          "type": "number",
+          "label": "Horizontal speed",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.1f",
+          "step_observation": {
+            "value": 0.10000000149011612,
+            "bits": "0x3dcccccd"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 30,
+            "bits": "0x41f00000"
+          },
+          "current_observation": {
+            "value": 15,
+            "bits": "0x41700000"
+          },
+          "saved_observation": {
+            "value": 15,
+            "bits": "0x41700000"
+          }
+        },
+        {
+          "control": "number",
+          "key": "ver_speed",
+          "setting_rva": "0x2e8f58",
+          "type": "number",
+          "label": "Vertical speed",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.1f",
+          "step_observation": {
+            "value": 0.10000000149011612,
+            "bits": "0x3dcccccd"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 30,
+            "bits": "0x41f00000"
+          },
+          "current_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "saved_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          }
+        },
+        {
+          "control": "boolean",
+          "key": "lock_on_vertical",
+          "setting_rva": "0x2e8f90",
+          "type": "boolean",
+          "label": "Vertical",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "silent_move_correct",
+          "setting_rva": "0x2e9050",
+          "type": "boolean",
+          "label": "Keep move direction",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "silent_ignore_manual_aim",
+          "setting_rva": "0x2e9030",
+          "type": "boolean",
+          "label": "Ignore manual aim",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "number",
+          "key": "predict",
+          "setting_rva": "0x2e9190",
+          "type": "number",
+          "label": "Predict",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f%%",
+          "step_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 100,
+            "bits": "0x42c80000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "current_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "saved_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          }
+        },
+        {
+          "control": "number",
+          "key": "aim_randomization",
+          "setting_rva": "0x2e9238",
+          "type": "number",
+          "label": "Randomization",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f%%",
+          "step_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 100,
+            "bits": "0x42c80000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "current_observation": {
+            "value": 0.5,
+            "bits": "0x3f000000"
+          },
+          "saved_observation": {
+            "value": 0.5,
+            "bits": "0x3f000000"
+          }
+        },
+        {
+          "control": "number",
+          "key": "hor_hitbox_correct",
+          "setting_rva": "0x2e91c8",
+          "type": "number",
+          "label": "Horizontal",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f%%",
+          "step_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 100,
+            "bits": "0x42c80000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "current_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "saved_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          }
+        },
+        {
+          "control": "number",
+          "key": "ver_hitbox_correct",
+          "setting_rva": "0x2e9200",
+          "type": "number",
+          "label": "Vertical",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f%%",
+          "step_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 100,
+            "bits": "0x42c80000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "current_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "saved_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          }
+        },
+        {
+          "control": "choice",
+          "key": "mode_target",
+          "setting_rva": "0x2e9150",
+          "type": "choice",
+          "label": "Mode",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "primary_text": null,
+          "secondary_text": "Mode",
+          "option_count": 2,
+          "options": [
+            {
+              "value": 0,
+              "label": "Single"
+            },
+            {
+              "value": 1,
+              "label": "Switch"
+            }
+          ],
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "choice",
+          "key": "sort_by",
+          "setting_rva": "0x2e92f0",
+          "type": "choice",
+          "label": "Sort by",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "primary_text": null,
+          "secondary_text": "Sort by",
+          "option_count": 4,
+          "options": [
+            {
+              "value": 0,
+              "label": "Distance"
+            },
+            {
+              "value": 1,
+              "label": "Health"
+            },
+            {
+              "value": 2,
+              "label": "Hurt time"
+            },
+            {
+              "value": 3,
+              "label": "Aim angle"
+            }
+          ],
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "allow_exceed_fov",
+          "setting_rva": "0x2e9290",
+          "type": "boolean",
+          "label": "Increased FOV while locked",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "range",
+          "key": "range",
+          "setting_rva": "0x2e9070",
+          "type": "range",
+          "label": null,
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "Range",
+          "pair_format": "%0.1f blocks",
+          "extra_ui_parameter_observations": {
+            "0x28": {
+              "value": -1.0800178705285228e+36,
+              "bits": "0xfb5000fe"
+            },
+            "0x2c": {
+              "value": 4.591074158667398e-41,
+              "bits": "0x00007ffb"
+            },
+            "0x30": {
+              "value": 0.10000000149011612,
+              "bits": "0x3dcccccd"
+            },
+            "0x34": {
+              "value": 0,
+              "bits": "0x00000000"
+            }
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 10,
+            "bits": "0x41200000"
+          },
+          "current_observation": [
+            {
+              "value": 1,
+              "bits": "0x3f800000"
+            },
+            {
+              "value": 4,
+              "bits": "0x40800000"
+            }
+          ],
+          "saved_observation": [
+            {
+              "value": 1,
+              "bits": "0x3f800000"
+            },
+            {
+              "value": 4,
+              "bits": "0x40800000"
+            }
+          ]
+        },
+        {
+          "control": "range",
+          "key": "fov",
+          "setting_rva": "0x2e8ed0",
+          "type": "range",
+          "label": null,
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "FOV",
+          "pair_format": "%0.0f°",
+          "extra_ui_parameter_observations": {
+            "0x28": {
+              "value": -1.0799992519103319e+36,
+              "bits": "0xfb500013"
+            },
+            "0x2c": {
+              "value": 4.591074158667398e-41,
+              "bits": "0x00007ffb"
+            },
+            "0x30": {
+              "value": 0.5,
+              "bits": "0x3f000000"
+            },
+            "0x34": {
+              "value": 2,
+              "bits": "0x40000000"
+            }
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 180,
+            "bits": "0x43340000"
+          },
+          "current_observation": [
+            {
+              "value": 4,
+              "bits": "0x40800000"
+            },
+            {
+              "value": 60,
+              "bits": "0x42700000"
+            }
+          ],
+          "saved_observation": [
+            {
+              "value": 4,
+              "bits": "0x40800000"
+            },
+            {
+              "value": 60,
+              "bits": "0x42700000"
+            }
+          ]
+        },
+        {
+          "control": "boolean",
+          "key": "require_sprint",
+          "setting_rva": "0x2e90c0",
+          "type": "boolean",
+          "label": "Sprinting",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "require_mouse_pressed",
+          "setting_rva": "0x2e90e0",
+          "type": "boolean",
+          "label": "Mouse pressed",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "require_mouse_moved",
+          "setting_rva": "0x2e8fb0",
+          "type": "boolean",
+          "label": "Mouse moved",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "disable_on_block_break",
+          "setting_rva": "0x2e9100",
+          "type": "boolean",
+          "label": "Disable while breaking blocks",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "require_weapon",
+          "setting_rva": "0x2e9120",
+          "type": "boolean",
+          "label": "Holding weapon",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "ignore_invis",
+          "setting_rva": "0x2e9270",
+          "type": "boolean",
+          "label": "Ignore invisibles",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "require_line_of_sight",
+          "setting_rva": "0x2e92b0",
+          "type": "boolean",
+          "label": "Not behind blocks",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        }
+      ]
+    },
+    {
+      "module": "Auto Clicker", "display_name": "Auto Clicker", "show_help": true, "setting_help":{"pattern":"Triggerbot attacks valid targets under the crosshair after the selected reaction delay.","trigger_reaction":"Wait after acquiring a new target, plus 0 to 2 ticks of variation.","trigger_crits":"Off attacks normally. Smart waits up to 12 ticks for a critical hit during a jump. Only requires a falling critical hit.","trigger_hold_attack":"Require the configured attack key to be physically held.","trigger_weapons_only":"Only attack with a sword, axe or hoe."},
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2e9330",
+          "name": "Auto Clicker",
+          "description": "Repeats attack clicks while you hold your attack button.",
+          "category_numeric": 0,
+          "callbacks": [
+            {
+              "event": 0,
+              "rva": "0x2ca10",
+              "priority_signed": 0
+            },
+            {
+              "event": 1,
+              "rva": "0x2ca90",
+              "priority_signed": 0
+            },
+            {
+              "event": 17,
+              "rva": "0x2d140",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {"key":"trigger_reaction","label":"Reaction delay","type":"number","format":"%.0f ticks","minimum_observation":{"value":0},"maximum_observation":{"value":10},"step":1},
+        {"key":"trigger_crits","label":"Critical hits","type":"choice","options":[{"label":"Off","value":0},{"label":"Smart","value":1},{"label":"Only","value":2}]},
+        {"key":"trigger_hold_attack","label":"Hold attack","type":"boolean"},
+        {"key":"trigger_players","label":"Players","type":"boolean"},
+        {"key":"trigger_hostiles","label":"Hostile mobs","type":"boolean"},
+        {"key":"trigger_invisible","label":"Invisible targets","type":"boolean"},
+        {"key":"trigger_weapons_only","label":"Weapons only","type":"boolean"},
+        {
+          "control": "choice",
+          "key": "pattern",
+          "setting_rva": "0x2e9650",
+          "type": "choice",
+          "label": "Click pattern",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "primary_text": null,
+          "secondary_text": "Click pattern",
+          "option_count": 3,
+          "options": [
+            {
+              "value": 0,
+              "label": "Jitter"
+            },
+            {
+              "value": 1,
+              "label": "Butterfly"
+            },
+            {"value":2,"label":"Triggerbot"}
+          ],
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "number",
+          "key": "target_cps",
+          "setting_rva": "0x2e95e8",
+          "type": "number",
+          "label": "Target CPS",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%0.1f CPS",
+          "step_observation": {
+            "value": 0.10000000149011612,
+            "bits": "0x3dcccccd"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "minimum_observation": {
+            "value": 8,
+            "bits": "0x41000000"
+          },
+          "maximum_observation": {
+            "value": 22,
+            "bits": "0x41b00000"
+          },
+          "current_observation": {
+            "value": 12,
+            "bits": "0x41400000"
+          },
+          "saved_observation": {
+            "value": 12,
+            "bits": "0x41400000"
+          }
+        },
+        {
+          "control": "boolean",
+          "key": "randomize_cps",
+          "setting_rva": "0x2e9620",
+          "type": "boolean",
+          "label": "Randomize",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "exhaust",
+          "setting_rva": "0x2e9690",
+          "type": "boolean",
+          "label": "Simulate exhaust",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "allow_block_break",
+          "setting_rva": "0x2e9588",
+          "type": "boolean",
+          "label": "Allow breaking blocks",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "allow_inventory",
+          "setting_rva": "0x2e9548",
+          "type": "boolean",
+          "label": "Click in inventory",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "inventory_randomize",
+          "setting_rva": "0x2e9568",
+          "type": "boolean",
+          "label": "Randomize speed",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "require_weapon",
+          "setting_rva": "0x2e95a8",
+          "type": "boolean",
+          "label": "Holding weapon",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "require_not_using_item",
+          "setting_rva": "0x2e95c8",
+          "type": "boolean",
+          "label": "Not using item",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        }
+      ]
+    },
+    {
+      "module": "Bridge Assist", "display_name": "Edge Sneak", "show_help": true, "setting_help": {"edge_offset": "Changes how close to a block edge you get before sneaking starts."},
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2e9ac0",
+          "name": "Bridge Assist",
+          "description": "Sneaks near block edges while you bridge and can select building blocks from the hotbar.",
+          "category_numeric": 3,
+          "callbacks": [
+            {
+              "event": 5,
+              "rva": "0x2de50",
+              "priority_signed": 0
+            },
+            {
+              "event": 14,
+              "rva": "0x2dec0",
+              "priority_signed": 0
+            },
+            {
+              "event": 17,
+              "rva": "0x2e260",
+              "priority_signed": 0
+            },
+            {
+              "event": 18,
+              "rva": "0x2e5a0",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "number",
+          "key": "edge_offset",
+          "setting_rva": "0x2e9dc8",
+          "type": "number",
+          "label": "Edge offset",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.2f blocks",
+          "step_observation": {
+            "value": 0.009999999776482582,
+            "bits": "0x3c23d70a"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 0.29989999532699585,
+            "bits": "0x3e998c7e"
+          },
+          "current_observation": {
+            "value": 0.20000000298023224,
+            "bits": "0x3e4ccccd"
+          },
+          "saved_observation": {
+            "value": 0.20000000298023224,
+            "bits": "0x3e4ccccd"
+          }
+        },
+        {
+          "control": "number",
+          "key": "unsneak_delay",
+          "setting_rva": "0x2e9e40",
+          "type": "number",
+          "label": "Unsneak delay",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f ms",
+          "step_observation": {
+            "value": 0.10000000149011612,
+            "bits": "0x3dcccccd"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 50,
+            "bits": "0x42480000"
+          },
+          "minimum_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "maximum_observation": {
+            "value": 6,
+            "bits": "0x40c00000"
+          },
+          "current_observation": {
+            "value": 3,
+            "bits": "0x40400000"
+          },
+          "saved_observation": {
+            "value": 3,
+            "bits": "0x40400000"
+          }
+        },
+        {
+          "control": "choice",
+          "key": "select_blocks",
+          "setting_rva": "0x2e9d48",
+          "type": "choice",
+          "label": "Select blocks",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "primary_text": null,
+          "secondary_text": "Select blocks",
+          "option_count": 3,
+          "options": [
+            {
+              "value": 0,
+              "label": "No"
+            },
+            {
+              "value": 1,
+              "label": "On depletion"
+            },
+            {
+              "value": 2,
+              "label": "Always"
+            }
+          ],
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "randomize",
+          "setting_rva": "0x2e9e00",
+          "type": "boolean",
+          "label": "Randomize",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "sneak_on_jump",
+          "setting_rva": "0x2e9da8",
+          "type": "boolean",
+          "label": "Sneak on jump",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "avoid_double_sneak",
+          "setting_rva": "0x2e9e20",
+          "type": "boolean",
+          "label": "Avoid double-sneaking",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "require_sneak",
+          "setting_rva": "0x2e9cd0",
+          "type": "boolean",
+          "label": "Sneak key pressed",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "require_holding_blocks",
+          "setting_rva": "0x2e9d88",
+          "type": "boolean",
+          "label": "Holding blocks",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "require_looking_down",
+          "setting_rva": "0x2e9cf0",
+          "type": "boolean",
+          "label": "Looking down",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "require_not_forward",
+          "setting_rva": "0x2e9d10",
+          "type": "boolean",
+          "label": "Not moving forward",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        }
+      ]
+    },
+    {
+      "module": "Player ESP", "display_name": "Player Highlight", "show_help": true,
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2e9e80",
+          "name": "Player ESP",
+          "description": "Draws a configurable highlight around other players.",
+          "category_numeric": 2,
+          "callbacks": [
+            {
+              "event": 6,
+              "rva": "0x2eb20",
+              "priority_signed": -300
+            },
+            {
+              "event": 7,
+              "rva": "0x2eea0",
+              "priority_signed": 0
+            },
+            {
+              "event": 18,
+              "rva": "0x2f3f0",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "choice",
+          "key": "mode",
+          "setting_rva": "0x2ea0e0",
+          "type": "choice",
+          "label": "Style",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "primary_text": null,
+          "secondary_text": "Style",
+          "option_count": 2,
+          "options": [
+            {
+              "value": 0,
+              "label": "2D"
+            },
+            {
+              "value": 1,
+              "label": "3D"
+            }
+          ],
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "number",
+          "key": "range",
+          "setting_rva": "0x2ea1a0",
+          "type": "number",
+          "label": "Range",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%0.0f blocks",
+          "step_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "minimum_observation": {
+            "value": 5,
+            "bits": "0x40a00000"
+          },
+          "maximum_observation": {
+            "value": 300,
+            "bits": "0x43960000"
+          },
+          "current_observation": {
+            "value": 150,
+            "bits": "0x43160000"
+          },
+          "saved_observation": {
+            "value": 150,
+            "bits": "0x43160000"
+          }
+        },
+        {
+          "control": "boolean",
+            "key": "hide_bots",
+            "type": "boolean",
+            "label": "Hide suspected bots"
+          },
+          {
+            "control": "boolean",
+            "key": "hide_friendlies",
+          "setting_rva": "0x2ea238",
+          "type": "boolean",
+          "label": "Hide friendlies",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "choice",
+          "key": "color_mode",
+          "setting_rva": "0x2ea290",
+          "type": "choice",
+          "label": "Colors",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "primary_text": null,
+          "secondary_text": "Colors",
+          "option_count": 2,
+          "options": [
+            {
+              "value": 0,
+              "label": "Automatic"
+            },
+            {
+              "value": 1,
+              "label": "Manual"
+            }
+          ],
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "color",
+          "key": "color_enemies",
+          "setting_rva": "0x2ea218",
+          "type": "color",
+          "label": null,
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": [
+            {
+              "value": 1,
+              "bits": "0x3f800000"
+            },
+            {
+              "value": 0,
+              "bits": "0x00000000"
+            },
+            {
+              "value": 0,
+              "bits": "0x00000000"
+            }
+          ],
+          "saved_observation": [
+            {
+              "value": 1,
+              "bits": "0x3f800000"
+            },
+            {
+              "value": 0,
+              "bits": "0x00000000"
+            },
+            {
+              "value": 0,
+              "bits": "0x00000000"
+            }
+          ]
+        },
+        {
+          "control": "color",
+          "key": "color_friendlies",
+          "setting_rva": "0x2ea1f8",
+          "type": "color",
+          "label": null,
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": [
+            {
+              "value": 0,
+              "bits": "0x00000000"
+            },
+            {
+              "value": 1,
+              "bits": "0x3f800000"
+            },
+            {
+              "value": 0,
+              "bits": "0x00000000"
+            }
+          ],
+          "saved_observation": [
+            {
+              "value": 0,
+              "bits": "0x00000000"
+            },
+            {
+              "value": 1,
+              "bits": "0x3f800000"
+            },
+            {
+              "value": 0,
+              "bits": "0x00000000"
+            }
+          ]
+        },
+        {
+          "control": "boolean",
+          "key": "override_target_color",
+          "setting_rva": "0x2ea258",
+          "type": "boolean",
+          "label": "Override target color",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "color",
+          "key": "color_target",
+          "setting_rva": "0x2ea1d8",
+          "type": "color",
+          "label": null,
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": [
+            {
+              "value": 1,
+              "bits": "0x3f800000"
+            },
+            {
+              "value": 1,
+              "bits": "0x3f800000"
+            },
+            {
+              "value": 0,
+              "bits": "0x00000000"
+            }
+          ],
+          "saved_observation": [
+            {
+              "value": 1,
+              "bits": "0x3f800000"
+            },
+            {
+              "value": 1,
+              "bits": "0x3f800000"
+            },
+            {
+              "value": 0,
+              "bits": "0x00000000"
+            }
+          ]
+        },
+        {
+          "control": "number",
+          "key": "line_width",
+          "setting_rva": "0x2ea090",
+          "type": "number",
+          "label": "Line width",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%0.0f px",
+          "step_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "minimum_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "maximum_observation": {
+            "value": 4,
+            "bits": "0x40800000"
+          },
+          "current_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "saved_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          }
+        },
+        {
+          "control": "boolean",
+          "key": "hurt_effect",
+          "setting_rva": "0x2ea140",
+          "type": "boolean",
+          "label": "Hurt effect",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "filled",
+          "setting_rva": "0x2ea160",
+          "type": "boolean",
+          "label": "Filled",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "show_2d_box",
+          "setting_rva": "0x2ea120",
+          "type": "boolean",
+          "label": "Show box",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "show_health_bar",
+          "setting_rva": "0x2ea180",
+          "type": "boolean",
+          "label": "Show health bar",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "chams",
+          "type": "boolean",
+          "label": "Chams",
+          "default": false
+        }
+      ]
+    },
+    {
+      "module": "Right Clicker", "display_name": "Fast Place", "show_help": true, "setting_help": {"placement_assist": "Helps keep rapid placements aligned with nearby block faces."},
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2ea2d0",
+          "name": "Right Clicker",
+          "description": "Repeats right clicks while you hold use with a block in hand, up to the selected rate.",
+          "category_numeric": 3,
+          "callbacks": [
+            {
+              "event": 0,
+              "rva": "0x2fbc0",
+              "priority_signed": -1000
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "number",
+          "key": "max_cps",
+          "setting_rva": "0x2ea4e0",
+          "type": "number",
+          "label": "Maximum CPS",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%0.1f CPS",
+          "step_observation": {
+            "value": 0.10000000149011612,
+            "bits": "0x3dcccccd"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "minimum_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "maximum_observation": {
+            "value": 50,
+            "bits": "0x42480000"
+          },
+          "current_observation": {
+            "value": 20,
+            "bits": "0x41a00000"
+          },
+          "saved_observation": {
+            "value": 20,
+            "bits": "0x41a00000"
+          }
+        },
+        {
+          "control": "number",
+          "key": "activate_delay",
+          "setting_rva": "0x2ea518",
+          "type": "number",
+          "label": "Activate delay",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%0.0f ms",
+          "step_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 50,
+            "bits": "0x42480000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 10,
+            "bits": "0x41200000"
+          },
+          "current_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "saved_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          }
+        },
+        {
+          "control": "boolean",
+          "key": "placement_assist",
+          "type": "boolean",
+          "label": "Placement Assist"
+        }
+      ]
+    },
+    {
+      "module": "Velocity", "display_name": "Jump Reset", "show_help": true,
+      "setting_help": {
+        "jump_tick": "Number of movement updates before releasing the jump input.",
+        "min_horizontal_kb": "Minimum combined horizontal knockback in raw velocity packet units."
+      },
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2ea7f0",
+          "name": "Velocity",
+          "description": "Times a jump after incoming knockback while you are on the ground.",
+          "category_numeric": 0,
+          "callbacks": [
+            {
+              "event": 0,
+              "rva": "0x30180",
+              "priority_signed": 0
+            },
+            {
+              "event": 2,
+              "rva": "0x302d0",
+              "priority_signed": -1000
+            },
+            {
+              "event": 5,
+              "rva": "0x303a0",
+              "priority_signed": 0
+            },
+            {
+              "event": 14,
+              "rva": "0x303c0",
+              "priority_signed": 0
+            },
+            {
+              "event": 15,
+              "rva": "0x30410",
+              "priority_signed": 100
+            },
+            {
+              "event": 17,
+              "rva": "0x30520",
+              "priority_signed": 100
+            },
+            {
+              "event": 18,
+              "rva": "0x308e0",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {"key": "jump_tick", "type": "number", "label": "Tick", "format": "%.0f ticks", "step": 1,
+         "minimum_observation": {"value": 1}, "maximum_observation": {"value": 12}},
+        {"key": "min_horizontal_kb", "type": "number", "label": "Min Horizontal KB", "format": "%.0f", "step": 1,
+         "minimum_observation": {"value": 0}, "maximum_observation": {"value": 5000}},
+        {
+          "control": "number",
+          "key": "jump_chance",
+          "setting_rva": "0x2eac78",
+          "type": "number",
+          "label": "Chance",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f%%",
+          "step_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 100,
+            "bits": "0x42c80000"
+          },
+          "current_observation": {
+            "value": 100,
+            "bits": "0x42c80000"
+          },
+          "saved_observation": {
+            "value": 100,
+            "bits": "0x42c80000"
+          }
+        },
+        {
+          "control": "boolean",
+          "key": "require_target",
+          "setting_rva": "0x2eaaf8",
+          "type": "boolean",
+          "label": "Looking at player",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "require_mouse",
+          "setting_rva": "0x2eaab8",
+          "type": "boolean",
+          "label": "Mouse pressed",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "require_forward",
+          "setting_rva": "0x2eaa98",
+          "type": "boolean",
+          "label": "Moving forward",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "require_weapon",
+          "setting_rva": "0x2eaad8",
+          "type": "boolean",
+          "label": "Holding weapon",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "require_sprinting_jump",
+          "setting_rva": "0x2eacb0",
+          "type": "boolean",
+          "label": "Sprinting",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        }
+      ]
+    },
+    {
+      "module": "Anti Bot", "display_name": "Bot Filter", "show_help": true,
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2eacd0",
+          "name": "Anti Bot",
+          "description": "Filters suspected bots from targeting.",
+          "category_numeric": 4,
+          "callbacks": [
+            {
+              "event": 0,
+              "rva": "0x30e70",
+              "priority_signed": 10000
+            },
+            {
+              "event": 5,
+              "rva": "0x31310",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "choice",
+          "key": "invalid_uuid",
+          "setting_rva": "0x2eaf58",
+          "type": "choice",
+          "label": "Invalid UUID",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "primary_text": null,
+          "secondary_text": "Invalid UUID",
+          "option_count": 3,
+          "options": [
+            {
+              "value": 0,
+              "label": "Off"
+            },
+            {
+              "value": 1,
+              "label": "Stationary only"
+            },
+            {
+              "value": 2,
+              "label": "Always"
+            }
+          ],
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "invalid_username",
+          "setting_rva": "0x2eafd8",
+          "type": "boolean",
+          "label": "Invalid username",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "always_invis",
+          "setting_rva": "0x2eafb8",
+          "type": "boolean",
+          "label": "Always invisible",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "always_stationary",
+          "setting_rva": "0x2eaf18",
+          "type": "boolean",
+          "label": "Always stationary",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "sleeping",
+          "setting_rva": "0x2eaf98",
+          "type": "boolean",
+          "label": "Sleeping",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "number",
+          "key": "min_age",
+          "setting_rva": "0x2eaee0",
+          "type": "number",
+          "label": "Minimum entity age",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f s",
+          "step_observation": {
+            "value": 20,
+            "bits": "0x41a00000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 0.05000000074505806,
+            "bits": "0x3d4ccccd"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 200,
+            "bits": "0x43480000"
+          },
+          "current_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "saved_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          }
+        }
+      ]
+    },
+    {
+      "module": "Auto Block",
+      "display_name": "Auto Block",
+      "show_help": true,
+      "registration": "registered",
+      "implementation": "local_extension",
+      "descriptor_observations": [{"name":"Auto Block","description":"Performs short distance-scaled sword blocks during combat using Passive or Active hit confirmation.","category_numeric":0,"callbacks":[]}],
+      "setting_help": {"mode":"Passive blocks when the targeted opponent takes damage. Active also blocks when taking damage while aiming at an opponent.","require_right_click":"Only trigger Auto Block while holding right click, suppressing vanilla sword blocking.","block_min":"Minimum block hold duration (ms) at close range.","block_max":"Maximum block hold duration (ms) scaled up to 3 blocks.","chance":"Chance (%) to block after a qualifying hit while attacking."},
+      "settings": [{"key":"mode","label":"Mode","type":"choice","control":"choice","options":[{"value":0,"label":"Passive"},{"value":1,"label":"Active"}]},{"key":"require_right_click","label":"Require right click","type":"boolean","control":"boolean","default":false},{"key":"block_min","label":"Minimum duration","type":"number","control":"number","minimum_observation":{"value":10},"maximum_observation":{"value":500},"step":1,"format":"%.0f ms"},{"key":"block_max","label":"Maximum duration","type":"number","control":"number","minimum_observation":{"value":10},"maximum_observation":{"value":500},"step":1,"format":"%.0f ms"},{"key":"chance","label":"Chance","type":"number","control":"number","minimum_observation":{"value":0},"maximum_observation":{"value":100},"step":1,"format":"%.0f%%"}]
+    },
+    {
+      "module": "Teams", "display_name": "Team Filter", "show_help": true,
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2eb400",
+          "name": "Teams",
+          "description": "Detects teammates from in-game team and color information so targeting can skip them.",
+          "category_numeric": 4,
+          "callbacks": [
+            {
+              "event": 0,
+              "rva": "0x31e10",
+              "priority_signed": 10000
+            },
+            {
+              "event": 5,
+              "rva": "0x31ff0",
+              "priority_signed": 0
+            },
+            {
+              "event": 26,
+              "rva": "0x320b0",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "boolean",
+          "key": "match_self_color",
+          "setting_rva": "0x2eb610",
+          "type": "boolean",
+          "label": "Match own nametag",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "match_armor",
+          "type": "boolean",
+          "label": "Match dyed armor (Bed Wars)",
+          "default": true
+        },
+        {
+          "control": "boolean",
+          "key": "match_scoreboard",
+          "type": "boolean",
+          "label": "Match scoreboard team",
+          "default": true
+        },
+        {
+          "control": "list",
+          "key": "team_colors",
+          "setting_rva": "0x2eb630",
+          "type": "list",
+          "label": null,
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "kind_observation": 0,
+          "callback_observations": {
+            "count": "0x321d0",
+            "name": "0x321e0",
+            "add": "0x32220",
+            "remove": "0x32400",
+            "clear": "0x32420"
+          }
+        }
+      ]
+    },
+    {
+      "module": "GUI",
+      "display_name": "GUI",
+      "setting_help": {
+        "streamproof": "Keeps supported HUD overlays out of supported capture methods."
+      },
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2eb740",
+          "name": "GUI",
+          "description": "In-game internal menu and HUD display settings.",
+          "category_numeric": 2,
+          "callbacks": [
+            {
+              "event": 0,
+              "rva": "0x325c0",
+              "priority_signed": 0
+            },
+            {
+              "event": 5,
+              "rva": "0x32600",
+              "priority_signed": 0
+            },
+            {
+              "event": 9,
+              "rva": "0x32730",
+              "priority_signed": 0
+            },
+            {
+              "event": 10,
+              "rva": "0x32740",
+              "priority_signed": 0
+            },
+            {
+              "event": 26,
+              "rva": "0x327c0",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "choice",
+          "key": "scale",
+          "setting_rva": "0x2eb970",
+          "type": "choice",
+          "label": "HUD scale",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "primary_text": null,
+          "secondary_text": "Scale",
+          "option_count": 4,
+          "options": [
+            {
+              "value": 0,
+              "label": "Small (75%)"
+            },
+            {
+              "value": 1,
+              "label": "Medium (100%)"
+            },
+            {
+              "value": 2,
+              "label": "Large (150%)"
+            },
+            {
+              "value": 3,
+              "label": "Extra large (200%)"
+            }
+          ],
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "key": "ui_size",
+          "label": "Menu size",
+          "type": "number",
+          "minimum_observation": {
+            "value": 75.0
+          },
+          "maximum_observation": {
+            "value": 200.0
+          },
+          "step": 5.0
+        },
+        {
+          "key": "accent_color",
+          "label": "Accent color",
+          "type": "color"
+        },
+        {
+          "key": "allow_input",
+          "label": "Allow movement",
+          "type": "boolean"
+        },
+        {
+          "key": "wide",
+          "label": "Wide layout",
+          "type": "boolean"
+        },
+        {
+          "key": "streamproof",
+          "label": "Streamproof",
+          "type": "boolean"
+        }
+      ],
+      "show_help": true
+    },
+    {
+      "module": "Blink", "display_name": "Packet Buffer", "show_help": true,
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2ec600",
+          "name": "Blink",
+          "description": "Temporarily holds outgoing updates and sends them when the buffer is released.",
+          "category_numeric": 4,
+          "callbacks": [
+            {
+              "event": 0,
+              "rva": "0x33660",
+              "priority_signed": 0
+            },
+            {
+              "event": 2,
+              "rva": "0x336d0",
+              "priority_signed": 0
+            },
+            {
+              "event": 3,
+              "rva": "0x33750",
+              "priority_signed": 0
+            },
+            {
+              "event": 5,
+              "rva": "0x33770",
+              "priority_signed": 0
+            },
+            {
+              "event": 14,
+              "rva": "0x337c0",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "key": "direction",
+          "setting_rva": "0x2ec888",
+          "control": "choice",
+          "source": "evidence/recovered_cpp/clean/Blink.cpp",
+          "type": "choice",
+          "label": "Direction",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "primary_text": null,
+          "secondary_text": "Direction",
+          "option_count": 3,
+          "options": [
+            {
+              "value": 0,
+              "label": "In"
+            },
+            {
+              "value": 1,
+              "label": "Out"
+            },
+            {
+              "value": 2,
+              "label": "Both"
+            }
+          ],
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "key": "max_duration",
+          "setting_rva": "0x2ec830",
+          "control": "number",
+          "source": "evidence/recovered_cpp/clean/Blink.cpp",
+          "type": "number",
+          "label": "Maximum duration",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.2f s",
+          "step_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 0.05000000074505806,
+            "bits": "0x3d4ccccd"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 1000,
+            "bits": "0x447a0000"
+          },
+          "current_observation": {
+            "value": 100,
+            "bits": "0x42c80000"
+          },
+          "saved_observation": {
+            "value": 100,
+            "bits": "0x42c80000"
+          }
+        },
+        {
+          "key": "disable_on_attack",
+          "setting_rva": "0x2ec810",
+          "control": "boolean",
+          "source": "evidence/recovered_cpp/clean/Blink.cpp",
+          "type": "boolean",
+          "label": "Attack",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "key": "disable_on_block_interact",
+          "setting_rva": "0x2ec8c8",
+          "control": "boolean",
+          "source": "evidence/recovered_cpp/clean/Blink.cpp",
+          "type": "boolean",
+          "label": "Block interact",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "key": "disable_on_block_dig",
+          "setting_rva": "0x2ec8e8",
+          "control": "boolean",
+          "source": "evidence/recovered_cpp/clean/Blink.cpp",
+          "type": "boolean",
+          "label": "Block dig",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        }
+      ]
+    },
+    {
+      "module": "Notifications", "display_name": "Status Toasts",
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2ed320",
+          "name": "Notifications",
+          "description": "Shows short on-screen notices for module and profile changes.",
+          "category_numeric": 2,
+          "callbacks": [
+            {
+              "event": 5,
+              "rva": "0x35000",
+              "priority_signed": 0
+            },
+            {
+              "event": 9,
+              "rva": "0x351a0",
+              "priority_signed": 0
+            },
+            {
+              "event": 10,
+              "rva": "0x354b0",
+              "priority_signed": -100
+            },
+            {
+              "event": 11,
+              "rva": "0x35960",
+              "priority_signed": 0
+            },
+            {
+              "event": 12,
+              "rva": "0x35a30",
+              "priority_signed": 0
+            },
+            {
+              "event": 19,
+              "rva": "0x35af0",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {"key":"notification_position","type":"choice","control":"choice","label":"Position","options":[{"value":0,"label":"Top left"},{"value":1,"label":"Top right"},{"value":2,"label":"Bottom left"},{"value":3,"label":"Bottom right"}]},
+        {"key":"notification_color","type":"color","control":"color","label":"Notification color"},
+        {
+          "control": "boolean",
+          "key": "hide_ingame",
+          "setting_rva": "0x2ed610",
+          "type": "boolean",
+          "label": "In-game",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "hide_hold_notifs",
+          "setting_rva": "0x2ed550",
+          "type": "boolean",
+          "label": "Hold bind is used",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "hide_bind_only",
+          "setting_rva": "0x2ed530",
+          "type": "boolean",
+          "label": "Module is bind-only",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "show_combat",
+          "setting_rva": "0x2ed570",
+          "type": "boolean",
+          "label": "Combat",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "show_move",
+          "setting_rva": "0x2ed590",
+          "type": "boolean",
+          "label": "Move",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "show_block",
+          "setting_rva": "0x2ed5b0",
+          "type": "boolean",
+          "label": "Block",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "show_visual",
+          "setting_rva": "0x2ed5d0",
+          "type": "boolean",
+          "label": "Visual",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "show_utility",
+          "setting_rva": "0x2ed5f0",
+          "type": "boolean",
+          "label": "Utility",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        }
+      ]
+    },
+    {
+      "module": "No Jump Delay", "display_name": "Continuous Jump",
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2ed630",
+          "name": "No Jump Delay",
+          "description": "Removes the normal pause between consecutive jumps.",
+          "category_numeric": 1,
+          "callbacks": [
+            {
+              "event": 17,
+              "rva": "0x35d50",
+              "priority_signed": 100
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": []
+    },
+    {
+      "module": "Sprint", "display_name": "Auto Sprint",
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2ed840",
+          "name": "Sprint",
+          "description": "Starts sprinting for you when your movement allows it.",
+          "category_numeric": 1,
+          "callbacks": [
+            {
+              "event": 17,
+              "rva": "0x35d80",
+              "priority_signed": 100
+            },
+            {
+              "event": 21,
+              "rva": "0x35e30",
+              "priority_signed": 100
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "boolean",
+          "key": "while_using_item",
+          "setting_rva": "0x2eda70",
+          "type": "boolean",
+          "label": "Using item",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "while_backwards",
+          "setting_rva": "0x2eda90",
+          "type": "boolean",
+          "label": "Backwards",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "while_sideways",
+          "setting_rva": "0x2edab0",
+          "type": "boolean",
+          "label": "Sideways",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "while_in_gui",
+          "setting_rva": "0x2eda50",
+          "type": "boolean",
+          "label": "In inventory",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        }
+      ]
+    },
+    {
+      "module": "Free Look", "display_name": "Free Camera", "show_help": true,
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2edef0",
+          "name": "Free Look",
+          "description": "Lets you look around without turning the direction your player faces.",
+          "category_numeric": 2,
+          "callbacks": [
+            {
+              "event": 5,
+              "rva": "0x37020",
+              "priority_signed": 0
+            },
+            {
+              "event": 13,
+              "rva": "0x37100",
+              "priority_signed": -1000
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [{"control":"checkbox","key":"silent_aim","type":"boolean","label":"Temporary silent aim (30 / 30, 10 blocks)"},
+        {
+          "control": "choice",
+          "key": "target_perspective",
+          "setting_rva": "0x2ee118",
+          "type": "choice",
+          "label": "Switch to",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "primary_text": null,
+          "secondary_text": "Switch to",
+          "option_count": 3,
+          "options": [
+            {
+              "value": 0,
+              "label": "First person"
+            },
+            {
+              "value": 1,
+              "label": "Third person"
+            },
+            {
+              "value": 2,
+              "label": "Third person (reverse)"
+            }
+          ],
+          "current_observation": 1,
+          "saved_observation": 1
+        }
+      ]
+    },
+    {
+      "module": "Auto Tool", "display_name": "Tool Swap",
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2ee158",
+          "name": "Auto Tool",
+          "description": "Selects a suitable hotbar tool for the block you are mining.",
+          "category_numeric": 3,
+          "callbacks": [
+            {
+              "event": 25,
+              "rva": "0x37180",
+              "priority_signed": 0
+            },
+            {
+              "event": 26,
+              "rva": "0x374b0",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "number",
+          "key": "activation_time",
+          "setting_rva": "0x2ee370",
+          "type": "number",
+          "label": "Activation time",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f ms",
+          "step_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 50,
+            "bits": "0x42480000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 10,
+            "bits": "0x41200000"
+          },
+          "current_observation": {
+            "value": 3,
+            "bits": "0x40400000"
+          },
+          "saved_observation": {
+            "value": 3,
+            "bits": "0x40400000"
+          }
+        },
+        {
+          "control": "boolean",
+          "key": "switch_back",
+          "setting_rva": "0x2ee468",
+          "type": "boolean",
+          "label": "Switch back when done",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "allow_using_sword",
+          "setting_rva": "0x2ee3c8",
+          "type": "boolean",
+          "label": "Sword",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "allow_using_tools",
+          "setting_rva": "0x2ee3e8",
+          "type": "boolean",
+          "label": "Tool",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "allow_using_fists",
+          "setting_rva": "0x2ee3a8",
+          "type": "boolean",
+          "label": "Fists",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "allow_using_other",
+          "setting_rva": "0x2ee408",
+          "type": "boolean",
+          "label": "Other",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "require_sneak",
+          "setting_rva": "0x2ee428",
+          "type": "boolean",
+          "label": "Sneaking",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "restrict_allowed_blocks",
+          "setting_rva": "0x2ee448",
+          "type": "boolean",
+          "label": "Restrict allowed blocks",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "list",
+          "key": "allowed_blocks",
+          "setting_rva": "0x2ee488",
+          "type": "list",
+          "label": null,
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "kind_observation": 0,
+          "callback_observations": {
+            "count": "0x2ab70",
+            "name": "0x2ab80",
+            "add": "0x2abb0",
+            "remove": "0x2ac30",
+            "clear": "0x2ac50"
+          }
+        }
+      ]
+    },
+    {
+      "module": "Hit Select", "display_name": "Hit Timing", "show_help": true, "setting_help": {"mode": "Chooses when attack clicks are allowed or held back.", "counter_delay": "Waits this long after taking damage before allowing a counterattack.", "counter_wait": "Limits how long you will wait for an opening before attacks are allowed again."},
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2ee4f0",
+          "name": "Hit Select",
+          "description": "Times your attack clicks around damage and hit trades. A click can be held back while you wait for a counterattack window.",
+          "category_numeric": 0,
+          "callbacks": [
+            {
+              "event": 0,
+              "rva": "0x376c0",
+              "priority_signed": 0
+            },
+            {
+              "event": 14,
+              "rva": "0x37710",
+              "priority_signed": -100
+            },
+            {
+              "event": 17,
+              "rva": "0x37ae0",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "choice",
+          "key": "mode",
+          "setting_rva": "0x2ee870",
+          "type": "choice",
+          "label": "Mode",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "primary_text": null,
+          "secondary_text": "Mode",
+          "option_count": 3,
+          "options": [
+            {
+              "value": 0,
+              "label": "Burst"
+            },
+            {
+              "value": 1,
+              "label": "Criticals"
+            },
+            {
+              "value": 2,
+              "label": "Counter"
+            }
+          ],
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "number",
+          "key": "cancel_rate",
+          "setting_rva": "0x2ee7e0",
+          "type": "number",
+          "label": "In combat",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f%%",
+          "step_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 100,
+            "bits": "0x42c80000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "current_observation": {
+            "value": 0.800000011920929,
+            "bits": "0x3f4ccccd"
+          },
+          "saved_observation": {
+            "value": 0.800000011920929,
+            "bits": "0x3f4ccccd"
+          }
+        },
+        {
+          "control": "number",
+          "key": "cancel_rate_air",
+          "setting_rva": "0x2ee700",
+          "type": "number",
+          "label": "Missed swings",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f%%",
+          "step_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 100,
+            "bits": "0x42c80000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "current_observation": {
+            "value": 0.4000000059604645,
+            "bits": "0x3ecccccd"
+          },
+          "saved_observation": {
+            "value": 0.4000000059604645,
+            "bits": "0x3ecccccd"
+          }
+        },
+        {
+          "control": "number",
+          "key": "pause_dur",
+          "setting_rva": "0x2ee738",
+          "type": "number",
+          "label": "Pause duration",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f ms",
+          "step_observation": {
+            "value": 0.0010000000474974513,
+            "bits": "0x3a83126f"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 50,
+            "bits": "0x42480000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 10,
+            "bits": "0x41200000"
+          },
+          "current_observation": {
+            "value": 10,
+            "bits": "0x41200000"
+          },
+          "saved_observation": {
+            "value": 10,
+            "bits": "0x41200000"
+          }
+        },
+        {
+          "control": "number",
+          "key": "wait_for_damage_dur",
+          "setting_rva": "0x2ee770",
+          "type": "number",
+          "label": "Wait for first hit",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f ms",
+          "step_observation": {
+            "value": 0.0010000000474974513,
+            "bits": "0x3a83126f"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 50,
+            "bits": "0x42480000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 8,
+            "bits": "0x41000000"
+          },
+          "current_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "saved_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          }
+        },
+        {
+          "control": "number",
+          "key": "trades_delay",
+          "setting_rva": "0x2ee7a8",
+          "type": "number",
+          "label": "Hit later in trades",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f ms",
+          "step_observation": {
+            "value": 0.0010000000474974513,
+            "bits": "0x3a83126f"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 50,
+            "bits": "0x42480000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 8,
+            "bits": "0x41000000"
+          },
+          "current_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "saved_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          }
+        },
+        {
+          "control": "boolean",
+          "key": "use_server_time",
+          "setting_rva": "0x2ee8b0",
+          "type": "boolean",
+          "label": "Use server attack time",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "fake_swing",
+          "setting_rva": "0x2ee910",
+          "type": "boolean",
+          "label": "Fake swing",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "crits_allow_reduce",
+          "setting_rva": "0x2ee8d0",
+          "type": "boolean",
+          "label": "Disable during knockback",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "require_damage",
+          "setting_rva": "0x2ee8f0",
+          "type": "boolean",
+          "label": "Only while damaged",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "require_sprint",
+          "setting_rva": "0x2ee818",
+          "type": "boolean",
+          "label": "Sprinting",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "require_weapon",
+          "setting_rva": "0x2ee838",
+          "type": "boolean",
+          "label": "Holding weapon",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "number",
+          "key": "counter_delay",
+          "type": "number",
+          "label": "Counter delay",
+          "format": "%.0f ticks",
+          "minimum_observation": {
+            "value": 1
+          },
+          "maximum_observation": {
+            "value": 4
+          },
+          "step_observation": {
+            "value": 1
+          }
+        },
+        {
+          "control": "number",
+          "key": "counter_wait",
+          "type": "number",
+          "label": "Opening wait limit",
+          "format": "%.0f ticks",
+          "minimum_observation": {
+            "value": 1
+          },
+          "maximum_observation": {
+            "value": 8
+          },
+          "step_observation": {
+            "value": 1
+          }
+        }
+      ]
+    },
+    {
+      "module": "Weapons", "display_name": "Weapon Filter",
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2ee930",
+          "name": "Weapons",
+          "description": "Chooses which items count as weapons for modules that require one.",
+          "category_numeric": 0,
+          "callbacks": [
+            {
+              "event": 26,
+              "rva": "0x38190",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "boolean",
+          "key": "fist",
+          "setting_rva": "0x2eeb40",
+          "type": "boolean",
+          "label": "Fist",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "swords",
+          "setting_rva": "0x2eed00",
+          "type": "boolean",
+          "label": "Swords",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "axes",
+          "setting_rva": "0x2eece0",
+          "type": "boolean",
+          "label": "Axes",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "list",
+          "key": "extra_items",
+          "setting_rva": "0x2eed20",
+          "type": "list",
+          "label": null,
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "kind_observation": 0,
+          "callback_observations": {
+            "count": "0x2ab70",
+            "name": "0x2ab80",
+            "add": "0x2abb0",
+            "remove": "0x2ac30",
+            "clear": "0x2ac50"
+          }
+        },
+        {
+          "control": "boolean",
+          "key": "enchant_sharpness",
+          "setting_rva": "0x2eec80",
+          "type": "boolean",
+          "label": "Sharpness",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "enchant_knockback",
+          "setting_rva": "0x2eeca0",
+          "type": "boolean",
+          "label": "Knockback",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "enchant_fire_aspect",
+          "setting_rva": "0x2eecc0",
+          "type": "boolean",
+          "label": "Fire aspect",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "1",
+          "setting_rva": "0x2eeb60",
+          "type": "boolean",
+          "label": "Slot 1",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "2",
+          "setting_rva": "0x2eeb80",
+          "type": "boolean",
+          "label": "Slot 2",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "3",
+          "setting_rva": "0x2eeba0",
+          "type": "boolean",
+          "label": "Slot 3",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "4",
+          "setting_rva": "0x2eebc0",
+          "type": "boolean",
+          "label": "Slot 4",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "5",
+          "setting_rva": "0x2eebe0",
+          "type": "boolean",
+          "label": "Slot 5",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "6",
+          "setting_rva": "0x2eec00",
+          "type": "boolean",
+          "label": "Slot 6",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "7",
+          "setting_rva": "0x2eec20",
+          "type": "boolean",
+          "label": "Slot 7",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "8",
+          "setting_rva": "0x2eec40",
+          "type": "boolean",
+          "label": "Slot 8",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "9",
+          "setting_rva": "0x2eec60",
+          "type": "boolean",
+          "label": "Slot 9",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        }
+      ]
+    },
+    {
+      "module": "Sprint Reset", "display_name": "Sprint Taps", "show_help": true, "setting_help": {"manual_style":"STap uses backward pulses during confirmed combos, including while strafing. Auto switch selects S-tap when the target is close and retreat is safe.","technique_key":"Toggles the active manual technique for this session. Changing Manual technique restores its selected behavior.","traditional_ticks":"Maximum backward hold for the standalone S-tap. Damage, unsafe footing or losing the target cancels the pulse.", "s_tap_require_ws":"In Manual WTap, hold forward and backward together to allow automatic S-taps. The module coordinates those inputs during the chord; releasing backward leaves W-tap active.", "adaptive_spacing": "Adjusts forward movement after a hit to keep a useful gap as the opponent moves. Can briefly back up when S-tap follow-up is enabled.", "spacing_distance": "Preferred eye-to-target hitbox distance in blocks. Spacing Assist uses relative movement to decide when to release forward or briefly back up.", "s_tap_followup": "Allows a short backward tap after a hit when staying too close would hurt your spacing.", "mode": "Selects W-tap, Sneak or NoStop with configurable delay and duration."},
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2efd00",
+          "name": "Sprint Reset",
+          "description": "Briefly releases forward movement or taps backward after a hit so you can resume sprinting before the next swing.",
+          "category_numeric": 0,
+          "callbacks": [
+            {
+              "event": 17,
+              "rva": "0x3ad10",
+              "priority_signed": -100
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {"control":"choice","key":"manual_style","type":"choice","label":"Manual technique","option_count":3,"options":[{"value":0,"label":"WTap"},{"value":1,"label":"STap"},{"value":2,"label":"Auto switch"}]},
+        {"control":"number","key":"traditional_ticks","type":"number","label":"Standalone S-tap duration","format":"%.0f ticks","minimum_observation":{"value":1},"maximum_observation":{"value":20},"step_observation":{"value":1}},{"label":"W-tap / S-tap toggle key","options":[{"value":0,"label":"NONE"},{"value":1,"label":"MOUSE1"},{"value":2,"label":"MOUSE2"},{"value":3,"label":"MOUSE3"},{"value":4,"label":"MOUSE4"},{"value":5,"label":"MOUSE5"},{"value":6,"label":"0"},{"value":7,"label":"1"},{"value":8,"label":"2"},{"value":9,"label":"3"},{"value":10,"label":"4"},{"value":11,"label":"5"},{"value":12,"label":"6"},{"value":13,"label":"7"},{"value":14,"label":"8"},{"value":15,"label":"9"},{"value":16,"label":"NUMPAD0"},{"value":17,"label":"NUMPAD1"},{"value":18,"label":"NUMPAD2"},{"value":19,"label":"NUMPAD3"},{"value":20,"label":"NUMPAD4"},{"value":21,"label":"NUMPAD5"},{"value":22,"label":"NUMPAD6"},{"value":23,"label":"NUMPAD7"},{"value":24,"label":"NUMPAD8"},{"value":25,"label":"NUMPAD9"},{"value":26,"label":"A"},{"value":27,"label":"B"},{"value":28,"label":"C"},{"value":29,"label":"D"},{"value":30,"label":"E"},{"value":31,"label":"F"},{"value":32,"label":"G"},{"value":33,"label":"H"},{"value":34,"label":"I"},{"value":35,"label":"J"},{"value":36,"label":"K"},{"value":37,"label":"L"},{"value":38,"label":"M"},{"value":39,"label":"N"},{"value":40,"label":"O"},{"value":41,"label":"P"},{"value":42,"label":"Q"},{"value":43,"label":"R"},{"value":44,"label":"S"},{"value":45,"label":"T"},{"value":46,"label":"U"},{"value":47,"label":"V"},{"value":48,"label":"W"},{"value":49,"label":"X"},{"value":50,"label":"Y"},{"value":51,"label":"Z"},{"value":52,"label":"COLON"},{"value":53,"label":"PLUS"},{"value":54,"label":"COMMA"},{"value":55,"label":"MINUS"},{"value":56,"label":"PERIOD"},{"value":57,"label":"SLASH"},{"value":58,"label":"GRAVE"},{"value":59,"label":"LBRACKET"},{"value":60,"label":"BACKSLASH"},{"value":61,"label":"RBRACKET"},{"value":62,"label":"QUOTE"},{"value":63,"label":"LEFT"},{"value":64,"label":"UP"},{"value":65,"label":"RIGHT"},{"value":66,"label":"DOWN"},{"value":67,"label":"F1"},{"value":68,"label":"F2"},{"value":69,"label":"F3"},{"value":70,"label":"F4"},{"value":71,"label":"F5"},{"value":72,"label":"F6"},{"value":73,"label":"F7"},{"value":74,"label":"F8"},{"value":75,"label":"F9"},{"value":76,"label":"F10"},{"value":77,"label":"F11"},{"value":78,"label":"F12"},{"value":79,"label":"F13"},{"value":80,"label":"F14"},{"value":81,"label":"F15"},{"value":82,"label":"F16"},{"value":83,"label":"BACKSPACE"},{"value":84,"label":"TAB"},{"value":85,"label":"ENTER"},{"value":86,"label":"CAPS"},{"value":87,"label":"ESC"},{"value":88,"label":"SPACE"},{"value":89,"label":"PREV"},{"value":90,"label":"NEXT"},{"value":91,"label":"END"},{"value":92,"label":"HOME"},{"value":93,"label":"PRNTSCR"},{"value":94,"label":"INS"},{"value":95,"label":"DEL"},{"value":96,"label":"NUMLOCK"},{"value":97,"label":"SCROLL"},{"value":98,"label":"LSHIFT"},{"value":99,"label":"RSHIFT"},{"value":100,"label":"LCONTROL"},{"value":101,"label":"RCONTROL"},{"value":102,"label":"LMENU"},{"value":103,"label":"RMENU"}],"control":"choice","option_count":104,"key":"technique_key","type":"choice"},
+        {"control":"checkbox","key":"s_tap_require_ws","type":"boolean","label":"Require W + S for S-tap"},
+        {"control":"choice","key":"configuration","type":"choice","label":"Configuration","option_count":2,"options":[{"value":0,"label":"Automatic"},{"value":1,"label":"Manual"}]},
+        {"control":"number","key":"s_tap_ticks","type":"number","label":"S-tap retreat duration","format":"%.0f ticks","minimum_observation":{"value":1},"maximum_observation":{"value":20},"step_observation":{"value":1}},
+        {"control":"number","key":"direct_s_tap_ticks","type":"number","label":"S-tap retreat duration","format":"%.0f ticks","minimum_observation":{"value":1},"maximum_observation":{"value":20},"step_observation":{"value":1}},
+        {
+          "control": "number",
+          "key": "spacing_distance",
+          "type": "number",
+          "label": "Preferred spacing",
+          "format": "%.2f blocks",
+          "minimum_observation": {"value": 2.4},
+          "maximum_observation": {"value": 2.95},
+          "step_observation": {"value": 0.05}
+        },
+        {
+          "control": "choice",
+          "key": "mode",
+          "setting_rva": "0x2eff28",
+          "type": "choice",
+          "label": "Mode",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "primary_text": null,
+          "secondary_text": "Mode",
+          "option_count": 3,
+          "options": [
+            {
+              "value": 0,
+              "label": "WTap"
+            },
+            {
+              "value": 1,
+              "label": "Sneak"
+            },
+            {
+              "value": 2,
+              "label": "NoStop"
+            }
+          ],
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "number",
+          "key": "delay",
+          "setting_rva": "0x2eff68",
+          "type": "number",
+          "label": "Delay",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f ms",
+          "step_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 50,
+            "bits": "0x42480000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 8,
+            "bits": "0x41000000"
+          },
+          "current_observation": {
+            "value": 4,
+            "bits": "0x40800000"
+          },
+          "saved_observation": {
+            "value": 4,
+            "bits": "0x40800000"
+          }
+        },
+        {
+          "control": "number",
+          "key": "duration",
+          "setting_rva": "0x2f0000",
+          "type": "number",
+          "label": "Stop duration",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f ms",
+          "step_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 50,
+            "bits": "0x42480000"
+          },
+          "minimum_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "maximum_observation": {
+            "value": 6,
+            "bits": "0x40c00000"
+          },
+          "current_observation": {
+            "value": 2,
+            "bits": "0x40000000"
+          },
+          "saved_observation": {
+            "value": 2,
+            "bits": "0x40000000"
+          }
+        },
+        {
+          "control": "boolean",
+          "key": "randomize",
+          "setting_rva": "0x2effa0",
+          "type": "boolean",
+          "label": "Randomize",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "wait_for_damage",
+          "setting_rva": "0x2effc0",
+          "type": "boolean",
+          "label": "Damaged",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "require_weapon",
+          "setting_rva": "0x2effe0",
+          "type": "boolean",
+          "label": "Holding weapon",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "boolean",
+          "key": "adaptive_spacing",
+          "type": "boolean",
+          "label": "Spacing Assist"
+        },
+        {
+          "control": "boolean",
+          "key": "s_tap_followup",
+          "type": "boolean",
+          "label": "S-tap on close follow-ups"
+        }
+      ]
+    },
+    {
+      "module": "No Hit Delay", "display_name": "Fast Swing Recovery",
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2f0b70",
+          "name": "No Hit Delay",
+          "description": "Shortens the pause after a missed swing.",
+          "category_numeric": 4,
+          "callbacks": [
+            {
+              "event": 14,
+              "rva": "0x3e590",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "choice",
+          "key": "mode",
+          "setting_rva": "0x2f0d90",
+          "type": "choice",
+          "label": "Mode",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "primary_text": null,
+          "secondary_text": "Mode",
+          "option_count": 2,
+          "options": [
+            {
+              "value": 0,
+              "label": "Regular"
+            },
+            {
+              "value": 1,
+              "label": "Legit"
+            }
+          ],
+          "current_observation": 0,
+          "saved_observation": 0
+        }
+      ]
+    },
+    {
+      "module": "Indicators", "display_name": "Projectile Indicators",
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2f1440",
+          "name": "Indicators",
+          "description": "Points out selected projectiles such as arrows, fireballs, and ender pearls.",
+          "category_numeric": 2,
+          "callbacks": [
+            {
+              "event": 5,
+              "rva": "0x3ea40",
+              "priority_signed": 0
+            },
+            {
+              "event": 7,
+              "rva": "0x3ead0",
+              "priority_signed": -300
+            },
+            {
+              "event": 18,
+              "rva": "0x3ef20",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "number",
+          "key": "scale",
+          "setting_rva": "0x2f1650",
+          "type": "number",
+          "label": "Scale",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f%%",
+          "step_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 50,
+            "bits": "0x42480000"
+          },
+          "minimum_observation": {
+            "value": 2,
+            "bits": "0x40000000"
+          },
+          "maximum_observation": {
+            "value": 6,
+            "bits": "0x40c00000"
+          },
+          "current_observation": {
+            "value": 2,
+            "bits": "0x40000000"
+          },
+          "saved_observation": {
+            "value": 2,
+            "bits": "0x40000000"
+          }
+        },
+        {
+          "control": "number",
+          "key": "radius",
+          "setting_rva": "0x2f1688",
+          "type": "number",
+          "label": "Radius",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f",
+          "step_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "minimum_observation": {
+            "value": 50,
+            "bits": "0x42480000"
+          },
+          "maximum_observation": {
+            "value": 200,
+            "bits": "0x43480000"
+          },
+          "current_observation": {
+            "value": 50,
+            "bits": "0x42480000"
+          },
+          "saved_observation": {
+            "value": 50,
+            "bits": "0x42480000"
+          }
+        },
+        {
+          "control": "boolean",
+          "key": "show_arrow",
+          "setting_rva": "0x2f16c0",
+          "type": "boolean",
+          "label": "Arrows",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "show_fireball",
+          "setting_rva": "0x2f16e0",
+          "type": "boolean",
+          "label": "Fireballs",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "show_pearl",
+          "setting_rva": "0x2f1700",
+          "type": "boolean",
+          "label": "Ender pearls",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "require_coming_closer",
+          "setting_rva": "0x2f1720",
+          "type": "boolean",
+          "label": "Coming closer",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        }
+      ]
+    },
+    {
+      "module": "Block ESP", "display_name": "Block Finder", "show_help": true,
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2f1740",
+          "name": "Block ESP",
+          "description": "Highlights selected block types in the world.",
+          "category_numeric": 2,
+          "callbacks": [
+            {
+              "event": 0,
+              "rva": "0x3f4c0",
+              "priority_signed": 0
+            },
+            {
+              "event": 5,
+              "rva": "0x3f6a0",
+              "priority_signed": 0
+            },
+            {
+              "event": 6,
+              "rva": "0x3f7b0",
+              "priority_signed": -200
+            },
+            {
+              "event": 20,
+              "rva": "0x3fa40",
+              "priority_signed": 0
+            },
+            {
+              "event": 26,
+              "rva": "0x3fa50",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "number",
+          "key": "range",
+          "setting_rva": "0x2f1a28",
+          "type": "number",
+          "label": "Range",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%0.0f chunk(s)",
+          "step_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "minimum_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "maximum_observation": {
+            "value": 10,
+            "bits": "0x41200000"
+          },
+          "current_observation": {
+            "value": 2,
+            "bits": "0x40000000"
+          },
+          "saved_observation": {
+            "value": 2,
+            "bits": "0x40000000"
+          }
+        },
+        {
+          "control": "list",
+          "key": "allowed_blocks",
+          "setting_rva": "0x2f1950",
+          "type": "list",
+          "label": null,
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "kind_observation": 1,
+          "callback_observations": {
+            "count": "0x40000",
+            "name": "0x40010",
+            "color": "0x40030",
+            "add": "0x40050",
+            "remove": "0x40240",
+            "clear": "0x40340"
+          }
+        },
+        {
+          "control": "boolean",
+          "key": "should_limit_block_render",
+          "setting_rva": "0x2f1a60",
+          "type": "boolean",
+          "label": "Enabled",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        },
+        {
+          "control": "number",
+          "key": "block_render_limit",
+          "setting_rva": "0x2f19f0",
+          "type": "number",
+          "label": "Limit per chunk section",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%0.0f block(s)",
+          "step_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "minimum_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "maximum_observation": {
+            "value": 100,
+            "bits": "0x42c80000"
+          },
+          "current_observation": {
+            "value": 100,
+            "bits": "0x42c80000"
+          },
+          "saved_observation": {
+            "value": 100,
+            "bits": "0x42c80000"
+          }
+        },
+        {
+          "control": "number",
+          "key": "line_width",
+          "setting_rva": "0x2f19b8",
+          "type": "number",
+          "label": "Line width",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%0.0f px",
+          "step_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "minimum_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "maximum_observation": {
+            "value": 4,
+            "bits": "0x40800000"
+          },
+          "current_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "saved_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          }
+        }
+      ]
+    },
+    {
+      "module": "No Hurt Cam", "display_name": "Steady Camera",
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2f22d8",
+          "name": "No Hurt Cam",
+          "description": "Removes the camera tilt when you take damage.",
+          "category_numeric": 2,
+          "callbacks": [],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": []
+    },
+    {
+      "module": "Instant Stop", "display_name": "Quick Brake", "show_help": true,
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2f2a80",
+          "name": "Instant Stop",
+          "description": "Briefly presses the opposite movement direction when you release your movement keys.",
+          "category_numeric": 1,
+          "callbacks": [
+            {
+              "event": 16,
+              "rva": "0x42650",
+              "priority_signed": 200
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": []
+    },
+    {
+      "module": "Anti Debuff", "display_name": "Effect Filter",
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2f3860",
+          "name": "Anti Debuff",
+          "description": "Reduces the selected blindness and portal effects on your view.",
+          "category_numeric": 2,
+          "callbacks": [
+            {
+              "event": 18,
+              "rva": "0x44940",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "boolean",
+          "key": "blindness",
+          "setting_rva": "0x2f3a70",
+          "type": "boolean",
+          "label": "Blindness",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        },
+        {
+          "control": "boolean",
+          "key": "nausea",
+          "setting_rva": "0x2f3a90",
+          "type": "boolean",
+          "label": "Nausea",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 1,
+          "saved_observation": 1
+        }
+      ]
+    },
+    {
+      "module": "Auto Weapon", "display_name": "Weapon Swap", "show_help": true,
+      "registration": "registered",
+      "descriptor_observations": [
+        {
+          "rva": "0x2f5af8",
+          "name": "Auto Weapon",
+          "description": "Selects a weapon from your hotbar when you attack.",
+          "category_numeric": 0,
+          "callbacks": [
+            {
+              "event": 25,
+              "rva": "0x4a340",
+              "priority_signed": 0
+            }
+          ],
+          "metadata_pointer_slots": {}
+        }
+      ],
+      "settings": [
+        {
+          "control": "number",
+          "key": "activation_time",
+          "setting_rva": "0x2f5d08",
+          "type": "number",
+          "label": "Activation time",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "format": "%.0f ms",
+          "step_observation": {
+            "value": 1,
+            "bits": "0x3f800000"
+          },
+          "extra_ui_parameter_observation": {
+            "value": 50,
+            "bits": "0x42480000"
+          },
+          "minimum_observation": {
+            "value": 0,
+            "bits": "0x00000000"
+          },
+          "maximum_observation": {
+            "value": 5,
+            "bits": "0x40a00000"
+          },
+          "current_observation": {
+            "value": 2,
+            "bits": "0x40000000"
+          },
+          "saved_observation": {
+            "value": 2,
+            "bits": "0x40000000"
+          }
+        },
+        {
+          "control": "boolean",
+          "key": "require_mouse_pressed",
+          "setting_rva": "0x2f5d40",
+          "type": "boolean",
+          "label": "Mouse pressed",
+          "default": null,
+          "default_status": "Startup initialization is not established by captured current/saved values.",
+          "current_observation": 0,
+          "saved_observation": 0
+        }
+      ]
+    },
+    {
+      "module": "Fullbright", "display_name": "Bright View",
+      "registration": "registered",
+      "implementation": "local_extension",
+      "descriptor_observations": [
+        {
+          "name": "Fullbright",
+          "description": "Brightens dark areas of the world.",
+          "category_numeric": 2,
+          "callbacks": []
+        }
+      ],
+      "settings": [
+        {
+          "key": "brightness",
+          "label": "Brightness",
+          "type": "number",
+          "minimum_observation": {
+            "value": 1
+          },
+          "maximum_observation": {
+            "value": 16
+          },
+          "step_observation": {
+            "value": 1
+          }
+        }
+      ]
+    },
+    {
+      "module": "Block Overlay", "display_name": "Block Outline",
+      "registration": "registered",
+      "implementation": "local_extension",
+      "descriptor_observations": [
+        {
+          "name": "Block Overlay",
+          "description": "Changes the outline around the block you are looking at.",
+          "category_numeric": 2,
+          "callbacks": []
+        }
+      ],
+      "settings": [
+        {
+          "key": "filled",
+          "label": "Filled",
+          "type": "boolean"
+        },
+        {
+          "key": "color",
+          "label": "Color",
+          "type": "color"
+        },
+        {
+          "key": "opacity",
+          "label": "Fill opacity",
+          "type": "number",
+          "minimum_observation": {
+            "value": 0
+          },
+          "maximum_observation": {
+            "value": 0.6
+          },
+          "step_observation": {
+            "value": 0.01
+          }
+        },
+        {
+          "key": "line_width",
+          "label": "Outline width",
+          "type": "number",
+          "minimum_observation": {
+            "value": 1
+          },
+          "maximum_observation": {
+            "value": 4
+          },
+          "step_observation": {
+            "value": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "module": "Keystrokes",
+      "display_name": "Input HUD",
+      "registration": "registered",
+      "implementation": "local_extension",
+      "descriptor_observations": [
+        {
+          "name": "Keystrokes",
+          "description": "Displays movement, jump, and mouse inputs in an overlay.",
+          "category_numeric": 2,
+          "callbacks": []
+        }
+      ],
+      "settings": [
+        {
+          "key": "x",
+          "label": "Horizontal position (%)",
+          "type": "number",
+          "minimum_observation": {
+            "value": 0
+          },
+          "maximum_observation": {
+            "value": 100
+          },
+          "step_observation": {
+            "value": 1
+          }
+        },
+        {
+          "key": "y",
+          "label": "Vertical position (%)",
+          "type": "number",
+          "minimum_observation": {
+            "value": 0
+          },
+          "maximum_observation": {
+            "value": 100
+          },
+          "step_observation": {
+            "value": 1
+          }
+        },
+        {
+          "key": "scale",
+          "label": "Scale",
+          "type": "number",
+          "minimum_observation": {
+            "value": 0.5
+          },
+          "maximum_observation": {
+            "value": 2
+          },
+          "step_observation": {
+            "value": 0.05
+          }
+        },
+        {
+          "key": "opacity",
+          "label": "Background opacity",
+          "type": "number",
+          "minimum_observation": {
+            "value": 0.1
+          },
+          "maximum_observation": {
+            "value": 1
+          },
+          "step_observation": {
+            "value": 0.05
+          }
+        },
+        {
+          "key": "show_cps",
+          "label": "Show CPS",
+          "type": "boolean"
+        },
+        {
+          "key": "accent",
+          "label": "Accent color",
+          "type": "color"
+        }
+      ]
+    },
+    {
+      "module": "FPS Boost", "display_name": "Render Optimizer", "show_help": true,
+      "registration": "registered",
+      "implementation": "local_extension",
+      "descriptor_observations": [
+        {
+          "name": "FPS Boost",
+          "description": "Lets you reduce optional visual effects and how far some objects are rendered.",
+          "category_numeric": 2,
+          "callbacks": []
+        }
+      ],
+      "settings": [
+        {
+          "key": "disable_particles",
+          "label": "Disable particles",
+          "type": "boolean"
+        },
+        {
+          "key": "disable_weather",
+          "label": "Disable weather",
+          "type": "boolean"
+        },
+        {
+          "key": "disable_break_animation",
+          "label": "Disable block break animation",
+          "type": "boolean"
+        },
+        {
+          "key": "reduce_entities",
+          "label": "Limit entity render distance",
+          "type": "boolean"
+        },
+        {
+          "key": "entity_distance",
+          "label": "Entity distance",
+          "type": "number",
+          "minimum_observation": {
+            "value": 16
+          },
+          "maximum_observation": {
+            "value": 256
+          },
+          "step_observation": {
+            "value": 8
+          }
+        },
+        {
+          "key": "limit_block_entities",
+          "label": "Limit block entity distance",
+          "type": "boolean"
+        },
+        {
+          "key": "block_entity_distance",
+          "label": "Block entity distance",
+          "type": "number",
+          "minimum_observation": {
+            "value": 8
+          },
+          "maximum_observation": {
+            "value": 128
+          },
+          "step_observation": {
+            "value": 8
+          }
+        },
+        {
+          "key": "disable_fog",
+          "label": "Disable fog",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "module": "Click Sound", "display_name": "Click Sounds", "show_help": true,
+      "setting_help": {"sound": "Butterfly plays the butterfly click sample when Auto Clicker is set to Butterfly.", "fast_place": "Plays a click sound when placing blocks with Fast Place."},
+      "registration": "registered",
+      "implementation": "local_extension",
+      "descriptor_observations": [
+        {
+          "name": "Click Sound",
+          "description": "Plays a local mouse click sound for each click made by Auto Clicker.",
+          "category_numeric": 4,
+          "callbacks": []
+        }
+      ],
+      "settings": [
+        {
+          "key": "sound",
+          "label": "Sound",
+          "type": "choice",
+          "control": "choice",
+          "options": [
+            {"value": 0, "label": "Default"},
+            {"value": 1, "label": "Butterfly"}
+          ]
+        },
+        {
+          "key": "fast_place",
+          "label": "Fast Place",
+          "type": "boolean",
+          "control": "boolean",
+          "default": false
+        }
+      ]
+    },
+    {
+      "module": "Skin Changer", "display_name": "Skin Studio", "show_help": true, "setting_help": {"local_cape": "Shows the bundled cape on your own player."},
+      "registration": "registered",
+      "implementation": "local_extension",
+      "descriptor_observations": [
+        {
+          "name": "Skin Changer",
+          "description": "Changes your skin, body model, and cape locally.",
+          "category_numeric": 2,
+          "callbacks": []
+        }
+      ],
+      "settings": [
+        {
+          "key": "source",
+          "label": "Skin source",
+          "type": "choice",
+          "options": [
+            {
+              "label": "Steve",
+              "value": 0
+            },
+            {
+              "label": "Alex",
+              "value": 1
+            },
+            {
+              "label": "Player name",
+              "value": 2
+            },
+            {
+              "label": "Local PNG",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "key": "player_name",
+          "label": "Minecraft player name",
+          "type": "text"
+        },
+        {
+          "key": "png_path",
+          "label": "PNG path",
+          "type": "text"
+        },
+        {
+          "key": "model",
+          "label": "PNG model",
+          "type": "choice",
+          "options": [
+            {
+              "label": "Classic",
+              "value": 0
+            },
+            {
+              "label": "Slim",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "key": "local_cape",
+          "label": "Local cape",
+          "type": "boolean"
+        },
+        {
+          "key": "body_model",
+          "label": "Body model",
+          "type": "choice",
+          "options": [
+            {
+              "label": "Auto",
+              "value": 0
+            },
+            {
+              "label": "Normal",
+              "value": 1
+            },
+            {
+              "label": "Slim",
+              "value": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "module": "Backtrack",
+      "display_name": "Backtrack",
+      "show_help": true,
+      "setting_help": {
+        "mode": "Normal buffers a timed burst after reaching the hit combo; Experimental A holds a rolling delay window.",
+        "delay": "How long inbound movement updates stay delayed before delivery (ms).",
+        "combo_threshold": "Hits required on the same player before activating a Normal window.",
+        "stop_on_local_damage": "Immediately flushes held packets and clears target when you take damage.",
+        "lerp_divisor": "Smoothing factor for interpolating the rendered server position box.",
+        "render_server_record": "Draws the interpolated real server position hitbox while tracking.",
+        "box_background": "Fill tint of the rendered server record box.",
+        "box_outlines": "Outline tint of the rendered server record box."
+      },
+      "registration": "registered",
+      "implementation": "local_extension",
+      "descriptor_observations": [
+        {
+          "name": "Backtrack",
+          "description": "Delays inbound packets during combat while tracking the opponent's real server position.",
+          "category_numeric": 0,
+          "callbacks": []
+        }
+      ],
+      "settings": [
+        {
+          "key": "mode",
+          "label": "Mode",
+          "type": "choice",
+          "options": [
+            {"label": "Normal", "value": 0},
+            {"label": "Experimental A", "value": 1}
+          ]
+        },
+        {
+          "key": "delay",
+          "label": "Delay",
+          "type": "number",
+          "format": "%.0f ms",
+          "minimum_observation": {"value": 10},
+          "maximum_observation": {"value": 1500},
+          "step": 10
+        },
+        {
+          "key": "combo_threshold",
+          "label": "Combo threshold",
+          "type": "number",
+          "format": "%.0f hits",
+          "minimum_observation": {"value": 1},
+          "maximum_observation": {"value": 5},
+          "step": 1
+        },
+        {
+          "key": "stop_on_local_damage",
+          "label": "Stop on local damage",
+          "type": "boolean"
+        },
+        {
+          "key": "lerp_divisor",
+          "label": "Lerp divisor",
+          "type": "number",
+          "format": "%.2f",
+          "minimum_observation": {"value": 0.009999999776482582},
+          "maximum_observation": {"value": 1.0},
+          "step": 0.01
+        },
+        {
+          "key": "render_server_record",
+          "label": "Render server record",
+          "type": "boolean"
+        },
+        {
+          "key": "box_background",
+          "label": "Box background",
+          "type": "color"
+        },
+        {
+          "key": "box_outlines",
+          "label": "Box outlines",
+          "type": "color"
+        }
+      ]
+    }
+  ]
+}

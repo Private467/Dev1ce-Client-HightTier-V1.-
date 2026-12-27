@@ -1,0 +1,339 @@
+[{"module":"Streamer Mode","implementation":"local_extension","observations":[{"category":2,"flags":0}]},
+  {"module": "Strafe Helper", "implementation": "local_extension", "observations": [{"category": 4, "flags": 0}]},
+  {"module": "Combo Counter", "implementation": "local_extension", "observations": [{"category": 2, "flags": 0}]},
+  {
+    "module": "Hit Particles",
+    "implementation": "local_extension",
+    "observations": [{"category": 2, "flags": 0}]
+  },
+  {
+    "module": "Aim Assist",
+    "observations": [
+      {
+        "rva": "0x2e8cc0",
+        "category": 0,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Auto Clicker",
+    "observations": [
+      {
+        "rva": "0x2e9330",
+        "category": 0,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Bridge Assist",
+    "observations": [
+      {
+        "rva": "0x2e9ac0",
+        "category": 3,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Player ESP",
+    "observations": [
+      {
+        "rva": "0x2e9e80",
+        "category": 2,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Right Clicker",
+    "observations": [
+      {
+        "rva": "0x2ea2d0",
+        "category": 3,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Velocity",
+    "observations": [
+      {
+        "rva": "0x2ea7f0",
+        "category": 0,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Anti Bot",
+    "observations": [
+      {
+        "rva": "0x2eacd0",
+        "category": 4,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Auto Block",
+    "observations": [
+      {
+        "rva": "0x2eaff8",
+        "category": 0,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Teams",
+    "observations": [
+      {
+        "rva": "0x2eb400",
+        "category": 4,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "GUI",
+    "observations": [
+      {
+        "rva": "0x2eb740",
+        "category": 2,
+        "flags": 10
+      }
+    ]
+  },
+  {
+    "module": "Blink",
+    "observations": [
+      {
+        "rva": "0x2ec600",
+        "category": 4,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Notifications",
+    "observations": [
+      {
+        "rva": "0x2ed320",
+        "category": 2,
+        "flags": 7
+      }
+    ]
+  },
+  {
+    "module": "No Jump Delay",
+    "observations": [
+      {
+        "rva": "0x2ed630",
+        "category": 1,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Sprint",
+    "observations": [
+      {
+        "rva": "0x2ed840",
+        "category": 1,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Free Look",
+    "observations": [
+      {
+        "rva": "0x2edef0",
+        "category": 2,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Auto Tool",
+    "observations": [
+      {
+        "rva": "0x2ee158",
+        "category": 3,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Hit Select",
+    "observations": [
+      {
+        "rva": "0x2ee4f0",
+        "category": 0,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Weapons",
+    "observations": [
+      {
+        "rva": "0x2ee930",
+        "category": 0,
+        "flags": 7
+      }
+    ]
+  },
+  {
+    "module": "Sprint Reset",
+    "observations": [
+      {
+        "rva": "0x2efd00",
+        "category": 0,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "No Hit Delay",
+    "observations": [
+      {
+        "rva": "0x2f0b70",
+        "category": 4,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Indicators",
+    "observations": [
+      {
+        "rva": "0x2f1440",
+        "category": 2,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Block ESP",
+    "observations": [
+      {
+        "rva": "0x2f1740",
+        "category": 2,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "No Hurt Cam",
+    "observations": [
+      {
+        "rva": "0x2f22d8",
+        "category": 2,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Instant Stop",
+    "observations": [
+      {
+        "rva": "0x2f2a80",
+        "category": 1,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Anti Debuff",
+    "observations": [
+      {
+        "rva": "0x2f3860",
+        "category": 2,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Auto Weapon",
+    "observations": [
+      {
+        "rva": "0x2f5af8",
+        "category": 0,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Fullbright",
+    "implementation": "local_extension",
+    "observations": [
+      {
+        "category": 2,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Block Overlay",
+    "implementation": "local_extension",
+    "observations": [
+      {
+        "category": 2,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Keystrokes",
+    "implementation": "local_extension",
+    "observations": [
+      {
+        "category": 2,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "FPS Boost",
+    "implementation": "local_extension",
+    "observations": [
+      {
+        "category": 2,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Click Sound",
+    "implementation": "local_extension",
+    "observations": [
+      {
+        "category": 4,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Skin Changer",
+    "implementation": "local_extension",
+    "observations": [
+      {
+        "category": 2,
+        "flags": 0
+      }
+    ]
+  },
+  {
+    "module": "Backtrack",
+    "implementation": "local_extension",
+    "observations": [
+      {
+        "category": 0,
+        "flags": 0
+      }
+    ]
+  }
+]

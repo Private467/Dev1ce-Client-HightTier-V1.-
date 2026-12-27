@@ -1,0 +1,7 @@
+#include "include/Resource.h"
+
+#ifdef EMBED_PAYLOADS
+IDR_PAYLOAD_NAMED    RCDATA "payload/dev1ce-named.jar"
+IDR_PAYLOAD_SRG      RCDATA "payload/dev1ce-srg.jar"
+IDR_PAYLOAD_OFFICIAL RCDATA "payload/dev1ce-official.jar"
+#endif

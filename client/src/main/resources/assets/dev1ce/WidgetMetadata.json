@@ -1,0 +1,937 @@
+{
+  "Strafe Helper": {},
+  "Streamer Mode": {},
+  "Click Sound": {
+    "sound": {
+      "label": "Sound"
+    },
+    "fast_place": {
+      "label": "Fast Place"
+    }
+  },
+  "Combo Counter": {
+    "size": {
+      "label": "Size",
+      "format": "%.0f%%"
+    },
+    "combo_timeout": {
+      "label": "Combo timeout (ms)",
+      "format": "%.0f ms"
+    }
+  },
+  "Auto Block": {
+    "mode": {
+      "label": "Mode"
+    },
+    "require_right_click": {
+      "label": "Require right click"
+    },
+    "block_min": {
+      "label": "Minimum duration",
+      "format": "%.0f ms"
+    },
+    "block_max": {
+      "label": "Maximum duration",
+      "format": "%.0f ms"
+    },
+    "chance": {
+      "label": "Chance",
+      "format": "%.0f%%"
+    }
+  },
+  "Hit Particles": {
+    "amount": {
+      "label": "Particles per hit"
+    }
+  },
+  "Aim Assist": {
+    "mode": {
+      "setting_rva": "0x2e8ff0",
+      "label": "Mode",
+      "flag": 0
+    },
+    "hor_speed": {
+      "setting_rva": "0x2e8f20",
+      "label": "Horizontal speed",
+      "format": "%.1f"
+    },
+    "ver_speed": {
+      "setting_rva": "0x2e8f58",
+      "label": "Vertical speed",
+      "format": "%.1f"
+    },
+    "lock_on_vertical": {
+      "setting_rva": "0x2e8f90",
+      "label": "Vertical"
+    },
+    "silent_move_correct": {
+      "setting_rva": "0x2e9050",
+      "label": "Keep move direction"
+    },
+    "silent_ignore_manual_aim": {
+      "setting_rva": "0x2e9030",
+      "label": "Ignore manual aim"
+    },
+    "predict": {
+      "setting_rva": "0x2e9190",
+      "label": "Predict",
+      "format": "%.0f%%"
+    },
+    "aim_randomization": {
+      "setting_rva": "0x2e9238",
+      "label": "Randomization",
+      "format": "%.0f%%"
+    },
+    "hor_hitbox_correct": {
+      "setting_rva": "0x2e91c8",
+      "label": "Horizontal",
+      "format": "%.0f%%"
+    },
+    "ver_hitbox_correct": {
+      "setting_rva": "0x2e9200",
+      "label": "Vertical",
+      "format": "%.0f%%"
+    },
+    "mode_target": {
+      "setting_rva": "0x2e9150",
+      "label": "Mode",
+      "flag": 0
+    },
+    "sort_by": {
+      "setting_rva": "0x2e92f0",
+      "label": "Sort by",
+      "flag": 0
+    },
+    "allow_exceed_fov": {
+      "setting_rva": "0x2e9290",
+      "label": "Increased FOV while locked"
+    },
+    "range": {
+      "setting_rva": "0x2e9070",
+      "label": "Range",
+      "format": "%0.1f blocks",
+      "pair_format": "%0.1f - %0.1f blocks"
+    },
+    "fov": {
+      "setting_rva": "0x2e8ed0",
+      "label": "FOV",
+      "format": "%0.0f°",
+      "pair_format": "%0.0f - %0.0f°"
+    },
+    "require_sprint": {
+      "setting_rva": "0x2e90c0",
+      "label": "Sprinting"
+    },
+    "require_mouse_pressed": {
+      "setting_rva": "0x2e90e0",
+      "label": "Mouse pressed"
+    },
+    "require_mouse_moved": {
+      "setting_rva": "0x2e8fb0",
+      "label": "Mouse moved"
+    },
+    "disable_on_block_break": {
+      "setting_rva": "0x2e9100",
+      "label": "Disable while breaking blocks"
+    },
+    "require_weapon": {
+      "setting_rva": "0x2e9120",
+      "label": "Holding weapon"
+    },
+    "ignore_invis": {
+      "setting_rva": "0x2e9270",
+      "label": "Ignore invisibles"
+    },
+    "require_line_of_sight": {
+      "setting_rva": "0x2e92b0",
+      "label": "Not behind blocks"
+    }
+  },
+  "Auto Clicker": {
+    "pattern": {
+      "setting_rva": "0x2e9650",
+      "label": "Click pattern",
+      "flag": 0
+    },
+    "target_cps": {
+      "setting_rva": "0x2e95e8",
+      "label": "Target CPS",
+      "format": "%0.1f CPS"
+    },
+    "randomize_cps": {
+      "setting_rva": "0x2e9620",
+      "label": "Randomize"
+    },
+    "exhaust": {
+      "setting_rva": "0x2e9690",
+      "label": "Simulate exhaust"
+    },
+    "allow_block_break": {
+      "setting_rva": "0x2e9588",
+      "label": "Allow breaking blocks"
+    },
+    "allow_inventory": {
+      "setting_rva": "0x2e9548",
+      "label": "Click in inventory"
+    },
+    "inventory_randomize": {
+      "setting_rva": "0x2e9568",
+      "label": "Randomize speed"
+    },
+    "require_weapon": {
+      "setting_rva": "0x2e95a8",
+      "label": "Holding weapon"
+    },
+    "require_not_using_item": {
+      "setting_rva": "0x2e95c8",
+      "label": "Not using item"
+    }
+  },
+  "Bridge Assist": {
+    "edge_offset": {
+      "setting_rva": "0x2e9dc8",
+      "label": "Edge offset",
+      "format": "%.2f blocks"
+    },
+    "unsneak_delay": {
+      "setting_rva": "0x2e9e40",
+      "label": "Unsneak delay",
+      "format": "%.0f ms"
+    },
+    "select_blocks": {
+      "setting_rva": "0x2e9d48",
+      "label": "Select blocks",
+      "flag": 0
+    },
+    "randomize": {
+      "setting_rva": "0x2e9e00",
+      "label": "Randomize"
+    },
+    "sneak_on_jump": {
+      "setting_rva": "0x2e9da8",
+      "label": "Sneak on jump"
+    },
+    "avoid_double_sneak": {
+      "setting_rva": "0x2e9e20",
+      "label": "Avoid double-sneaking"
+    },
+    "require_sneak": {
+      "setting_rva": "0x2e9cd0",
+      "label": "Sneak key pressed"
+    },
+    "require_holding_blocks": {
+      "setting_rva": "0x2e9d88",
+      "label": "Holding blocks"
+    },
+    "require_looking_down": {
+      "setting_rva": "0x2e9cf0",
+      "label": "Looking down"
+    },
+    "require_not_forward": {
+      "setting_rva": "0x2e9d10",
+      "label": "Not moving forward"
+    }
+  },
+  "Player ESP": {
+    "mode": {
+      "setting_rva": "0x2ea0e0",
+      "label": "Style",
+      "flag": 0
+    },
+    "range": {
+      "setting_rva": "0x2ea1a0",
+      "label": "Range",
+      "format": "%0.0f blocks"
+    },
+    "hide_bots": {
+      "label": "Hide suspected bots"
+    },
+    "hide_friendlies": {
+      "setting_rva": "0x2ea238",
+      "label": "Hide friendlies"
+    },
+    "color_mode": {
+      "setting_rva": "0x2ea290",
+      "label": "Colors",
+      "flag": 0
+    },
+    "color_enemies": {
+      "setting_rva": "0x2ea218",
+      "label": "Enemy color"
+    },
+    "color_friendlies": {
+      "setting_rva": "0x2ea1f8",
+      "label": "Friendly color"
+    },
+    "override_target_color": {
+      "setting_rva": "0x2ea258",
+      "label": "Override target color"
+    },
+    "color_target": {
+      "setting_rva": "0x2ea1d8",
+      "label": "Target color"
+    },
+    "line_width": {
+      "setting_rva": "0x2ea090",
+      "label": "Line width",
+      "format": "%0.0f px"
+    },
+    "hurt_effect": {
+      "setting_rva": "0x2ea140",
+      "label": "Hurt effect"
+    },
+    "filled": {
+      "setting_rva": "0x2ea160",
+      "label": "Filled"
+    },
+    "show_2d_box": {
+      "setting_rva": "0x2ea120",
+      "label": "Show box"
+    },
+    "show_health_bar": {
+      "setting_rva": "0x2ea180",
+      "label": "Show health bar"
+    },
+    "chams": {
+      "label": "Chams"
+    }
+  },
+  "Right Clicker": {
+    "max_cps": {
+      "setting_rva": "0x2ea4e0",
+      "label": "Maximum CPS",
+      "format": "%0.1f CPS"
+    },
+    "activate_delay": {
+      "setting_rva": "0x2ea518",
+      "label": "Activate delay",
+      "format": "%0.0f ms"
+    },
+    "placement_assist": {
+      "label": "Placement Assist"
+    }
+  },
+  "Velocity": {
+    "jump_chance": {
+      "setting_rva": "0x2eac78",
+      "label": "Chance",
+      "format": "%.0f%%"
+    },
+    "require_sprinting_jump": {
+      "setting_rva": "0x2eacb0",
+      "label": "Sprinting"
+    },
+    "require_target": {
+      "setting_rva": "0x2eaaf8",
+      "label": "Player under crosshair"
+    },
+    "require_mouse": {
+      "setting_rva": "0x2eaab8",
+      "label": "Hold attack key"
+    },
+    "require_forward": {
+      "setting_rva": "0x2eaa98",
+      "label": "Moving forward"
+    },
+    "require_weapon": {
+      "setting_rva": "0x2eaad8",
+      "label": "Holding weapon"
+    }
+  },
+  "Anti Bot": {
+    "invalid_uuid": {
+      "setting_rva": "0x2eaf58",
+      "label": "Invalid UUID",
+      "flag": 0
+    },
+    "invalid_username": {
+      "setting_rva": "0x2eafd8",
+      "label": "Invalid username"
+    },
+    "always_invis": {
+      "setting_rva": "0x2eafb8",
+      "label": "Always invisible"
+    },
+    "always_stationary": {
+      "setting_rva": "0x2eaf18",
+      "label": "Always stationary"
+    },
+    "sleeping": {
+      "setting_rva": "0x2eaf98",
+      "label": "Sleeping"
+    },
+    "min_age": {
+      "setting_rva": "0x2eaee0",
+      "label": "Minimum entity age",
+      "format": "%.0f s"
+    }
+  },
+  "Teams": {
+    "match_armor": {
+      "label": "Match dyed armor (Bed Wars)"
+    },
+    "match_scoreboard": {
+      "label": "Match scoreboard team"
+    },
+    "match_self_color": {
+      "setting_rva": "0x2eb610",
+      "label": "Match own nametag"
+    },
+    "team_colors": {
+      "setting_rva": "0x2eb630",
+      "label": "Colors",
+      "title": "Search color",
+      "suggestions_endpoint_present": true
+    }
+  },
+  "GUI": {
+    "streamproof": {
+      "label": "Streamproof"
+    },
+    "scale": {
+      "setting_rva": "0x2eb970",
+      "label": "Scale",
+      "flag": 0
+    },
+    "ui_size": {
+      "label": "Menu size",
+      "step_observation": 5.0,
+      "format": "%.0f%%"
+    },
+    "accent_color": {
+      "label": "Accent color"
+    },
+    "allow_input": {
+      "label": "Allow movement"
+    },
+    "wide": {
+      "label": "Wide layout"
+    }
+  },
+  "Blink": {
+    "direction": {
+      "setting_rva": "0x2ec888",
+      "label": "Direction",
+      "flag": 0
+    },
+    "max_duration": {
+      "setting_rva": "0x2ec830",
+      "label": "Maximum duration",
+      "format": "%.2f s"
+    },
+    "disable_on_attack": {
+      "setting_rva": "0x2ec810",
+      "label": "Attack"
+    },
+    "disable_on_block_interact": {
+      "setting_rva": "0x2ec8c8",
+      "label": "Block interact"
+    },
+    "disable_on_block_dig": {
+      "setting_rva": "0x2ec8e8",
+      "label": "Block dig"
+    }
+  },
+  "Notifications": {
+    "notification_position": {
+      "label": "Position"
+    },
+    "notification_color": {
+      "label": "Notification color",
+      "suggestions_endpoint_present": false
+    },
+    "hide_ingame": {
+      "setting_rva": "0x2ed610",
+      "label": "In-game"
+    },
+    "hide_hold_notifs": {
+      "setting_rva": "0x2ed550",
+      "label": "Hold bind is used"
+    },
+    "hide_bind_only": {
+      "setting_rva": "0x2ed530",
+      "label": "Module is bind-only"
+    },
+    "show_combat": {
+      "setting_rva": "0x2ed570",
+      "label": "Combat"
+    },
+    "show_move": {
+      "setting_rva": "0x2ed590",
+      "label": "Move"
+    },
+    "show_block": {
+      "setting_rva": "0x2ed5b0",
+      "label": "Block"
+    },
+    "show_visual": {
+      "setting_rva": "0x2ed5d0",
+      "label": "Visual"
+    },
+    "show_utility": {
+      "setting_rva": "0x2ed5f0",
+      "label": "Utility"
+    }
+  },
+  "No Jump Delay": {},
+  "Sprint": {
+    "vanilla_movement": {
+      "label": "Vanilla movement"
+    },
+    "while_using_item": {
+      "setting_rva": "0x2eda70",
+      "label": "Using item"
+    },
+    "while_backwards": {
+      "setting_rva": "0x2eda90",
+      "label": "Backwards"
+    },
+    "while_sideways": {
+      "setting_rva": "0x2edab0",
+      "label": "Sideways"
+    },
+    "while_in_gui": {
+      "setting_rva": "0x2eda50",
+      "label": "In inventory"
+    }
+  },
+  "Free Look": {
+    "silent_aim": {
+      "label": "Temporary silent aim"
+    },
+    "target_perspective": {
+      "setting_rva": "0x2ee118",
+      "label": "Switch to",
+      "flag": 0
+    }
+  },
+  "Auto Tool": {
+    "activation_time": {
+      "setting_rva": "0x2ee370",
+      "label": "Activation time",
+      "format": "%.0f ms"
+    },
+    "switch_back": {
+      "setting_rva": "0x2ee468",
+      "label": "Switch back when done"
+    },
+    "allow_using_sword": {
+      "setting_rva": "0x2ee3c8",
+      "label": "Sword"
+    },
+    "allow_using_tools": {
+      "setting_rva": "0x2ee3e8",
+      "label": "Tool"
+    },
+    "allow_using_fists": {
+      "setting_rva": "0x2ee3a8",
+      "label": "Fists"
+    },
+    "allow_using_other": {
+      "setting_rva": "0x2ee408",
+      "label": "Other"
+    },
+    "require_sneak": {
+      "setting_rva": "0x2ee428",
+      "label": "Sneaking"
+    },
+    "restrict_allowed_blocks": {
+      "setting_rva": "0x2ee448",
+      "label": "Restrict allowed blocks"
+    },
+    "allowed_blocks": {
+      "setting_rva": "0x2ee488",
+      "label": "Allowed blocks",
+      "title": "Search item",
+      "suggestions_endpoint_present": true
+    }
+  },
+  "Hit Select": {
+    "mode": {
+      "setting_rva": "0x2ee870",
+      "label": "Mode",
+      "flag": 0
+    },
+    "cancel_rate": {
+      "setting_rva": "0x2ee7e0",
+      "label": "In combat",
+      "format": "%.0f%%"
+    },
+    "cancel_rate_air": {
+      "setting_rva": "0x2ee700",
+      "label": "Missed swings",
+      "format": "%.0f%%"
+    },
+    "pause_dur": {
+      "setting_rva": "0x2ee738",
+      "label": "Pause duration",
+      "format": "%.0f ms"
+    },
+    "wait_for_damage_dur": {
+      "setting_rva": "0x2ee770",
+      "label": "Wait for first hit",
+      "format": "%.0f ms"
+    },
+    "trades_delay": {
+      "setting_rva": "0x2ee7a8",
+      "label": "Hit later in trades",
+      "format": "%.0f ms"
+    },
+    "use_server_time": {
+      "setting_rva": "0x2ee8b0",
+      "label": "Use server attack time"
+    },
+    "fake_swing": {
+      "setting_rva": "0x2ee910",
+      "label": "Fake swing"
+    },
+    "crits_allow_reduce": {
+      "setting_rva": "0x2ee8d0",
+      "label": "Disable during knockback"
+    },
+    "require_damage": {
+      "setting_rva": "0x2ee8f0",
+      "label": "Only while damaged"
+    },
+    "require_sprint": {
+      "setting_rva": "0x2ee818",
+      "label": "Sprinting"
+    },
+    "require_weapon": {
+      "setting_rva": "0x2ee838",
+      "label": "Holding weapon"
+    },
+    "counter_delay": {
+      "label": "Counter delay",
+      "format": "%.0f ticks"
+    },
+    "counter_wait": {
+      "label": "Opening wait limit",
+      "format": "%.0f ticks"
+    }
+  },
+  "Weapons": {
+    "1": {
+      "setting_rva": "0x2eeb60",
+      "label": "Slot 1"
+    },
+    "2": {
+      "setting_rva": "0x2eeb80",
+      "label": "Slot 2"
+    },
+    "3": {
+      "setting_rva": "0x2eeba0",
+      "label": "Slot 3"
+    },
+    "4": {
+      "setting_rva": "0x2eebc0",
+      "label": "Slot 4"
+    },
+    "5": {
+      "setting_rva": "0x2eebe0",
+      "label": "Slot 5"
+    },
+    "6": {
+      "setting_rva": "0x2eec00",
+      "label": "Slot 6"
+    },
+    "7": {
+      "setting_rva": "0x2eec20",
+      "label": "Slot 7"
+    },
+    "8": {
+      "setting_rva": "0x2eec40",
+      "label": "Slot 8"
+    },
+    "9": {
+      "setting_rva": "0x2eec60",
+      "label": "Slot 9"
+    },
+    "fist": {
+      "setting_rva": "0x2eeb40",
+      "label": "Fist"
+    },
+    "swords": {
+      "setting_rva": "0x2eed00",
+      "label": "Swords"
+    },
+    "axes": {
+      "setting_rva": "0x2eece0",
+      "label": "Axes"
+    },
+    "extra_items": {
+      "setting_rva": "0x2eed20",
+      "label": "Extra",
+      "title": "Search item",
+      "suggestions_endpoint_present": true
+    },
+    "enchant_sharpness": {
+      "setting_rva": "0x2eec80",
+      "label": "Sharpness"
+    },
+    "enchant_knockback": {
+      "setting_rva": "0x2eeca0",
+      "label": "Knockback"
+    },
+    "enchant_fire_aspect": {
+      "setting_rva": "0x2eecc0",
+      "label": "Fire aspect"
+    }
+  },
+  "Sprint Reset": {
+    "manual_style": {
+      "label": "Manual technique"
+    },
+    "technique_key": {
+      "label": "W-tap / S-tap toggle key"
+    },
+    "traditional_ticks": {
+      "label": "Standalone S-tap duration"
+    },
+    "s_tap_require_ws": {
+      "label": "Require W + S for S-tap"
+    },
+    "configuration": {
+      "label": "Configuration"
+    },
+    "s_tap_ticks": {
+      "label": "S-tap retreat duration"
+    },
+    "direct_s_tap_ticks": {
+      "label": "S-tap retreat duration"
+    },
+    "spacing_distance": {
+      "label": "Preferred spacing (blocks)"
+    },
+    "mode": {
+      "setting_rva": "0x2eff28",
+      "label": "Mode",
+      "flag": 0
+    },
+    "delay": {
+      "setting_rva": "0x2eff68",
+      "label": "Delay"
+    },
+    "duration": {
+      "setting_rva": "0x2f0000",
+      "label": "Stop duration"
+    },
+    "randomize": {
+      "setting_rva": "0x2effa0",
+      "label": "Randomize"
+    },
+    "wait_for_damage": {
+      "setting_rva": "0x2effc0",
+      "label": "Damaged"
+    },
+    "require_weapon": {
+      "setting_rva": "0x2effe0",
+      "label": "Holding weapon"
+    },
+    "adaptive_spacing": {
+      "label": "Spacing Assist"
+    },
+    "s_tap_followup": {
+      "label": "S-tap on close follow-ups"
+    }
+  },
+  "No Hit Delay": {
+    "mode": {
+      "setting_rva": "0x2f0d90",
+      "label": "Mode",
+      "flag": 0
+    }
+  },
+  "Indicators": {
+    "scale": {
+      "setting_rva": "0x2f1650",
+      "label": "Scale",
+      "format": "%.0f%%"
+    },
+    "radius": {
+      "setting_rva": "0x2f1688",
+      "label": "Radius",
+      "format": "%.0f"
+    },
+    "show_arrow": {
+      "setting_rva": "0x2f16c0",
+      "label": "Arrows"
+    },
+    "show_fireball": {
+      "setting_rva": "0x2f16e0",
+      "label": "Fireballs"
+    },
+    "show_pearl": {
+      "setting_rva": "0x2f1700",
+      "label": "Ender pearls"
+    },
+    "require_coming_closer": {
+      "setting_rva": "0x2f1720",
+      "label": "Coming closer"
+    }
+  },
+  "Block ESP": {
+    "range": {
+      "setting_rva": "0x2f1a28",
+      "label": "Range",
+      "format": "%0.0f chunk(s)"
+    },
+    "allowed_blocks": {
+      "setting_rva": "0x2f1950",
+      "label": "Block types",
+      "title": "Search block",
+      "suggestions_endpoint_present": true
+    },
+    "should_limit_block_render": {
+      "setting_rva": "0x2f1a60",
+      "label": "Enabled"
+    },
+    "block_render_limit": {
+      "setting_rva": "0x2f19f0",
+      "label": "Limit per chunk",
+      "format": "%0.0f block(s)"
+    },
+    "line_width": {
+      "setting_rva": "0x2f19b8",
+      "label": "Line width",
+      "format": "%0.0f px"
+    }
+  },
+  "No Hurt Cam": {},
+  "Instant Stop": {},
+  "Anti Debuff": {
+    "blindness": {
+      "setting_rva": "0x2f3a70",
+      "label": "Blindness"
+    },
+    "nausea": {
+      "setting_rva": "0x2f3a90",
+      "label": "Nausea"
+    }
+  },
+  "Auto Weapon": {
+    "activation_time": {
+      "setting_rva": "0x2f5d08",
+      "label": "Activation time",
+      "format": "%.0f ms"
+    },
+    "require_mouse_pressed": {
+      "setting_rva": "0x2f5d40",
+      "label": "Mouse pressed"
+    }
+  },
+  "Fullbright": {
+    "brightness": {
+      "label": "Brightness"
+    }
+  },
+  "Block Overlay": {
+    "filled": {
+      "label": "Filled"
+    },
+    "color": {
+      "label": "Color"
+    },
+    "opacity": {
+      "label": "Fill opacity"
+    },
+    "line_width": {
+      "label": "Outline width"
+    }
+  },
+  "Keystrokes": {
+    "x": {
+      "label": "Horizontal position (%)"
+    },
+    "y": {
+      "label": "Vertical position (%)"
+    },
+    "scale": {
+      "label": "Scale"
+    },
+    "opacity": {
+      "label": "Background opacity"
+    },
+    "show_cps": {
+      "label": "Show CPS"
+    },
+    "accent": {
+      "label": "Accent color"
+    }
+  },
+  "FPS Boost": {
+    "disable_particles": {
+      "label": "Disable particles"
+    },
+    "disable_weather": {
+      "label": "Disable weather"
+    },
+    "disable_break_animation": {
+      "label": "Disable block break animation"
+    },
+    "reduce_entities": {
+      "label": "Limit entity render distance"
+    },
+    "entity_distance": {
+      "label": "Entity distance"
+    },
+    "limit_block_entities": {
+      "label": "Limit block entity distance"
+    },
+    "block_entity_distance": {
+      "label": "Block entity distance"
+    },
+    "disable_fog": {
+      "label": "Disable fog"
+    }
+  },
+  "Skin Changer": {
+    "body_model": {
+      "label": "Body model"
+    },
+    "source": {
+      "label": "Skin source"
+    },
+    "player_name": {
+      "label": "Minecraft player name"
+    },
+    "png_path": {
+      "label": "PNG path"
+    },
+    "model": {
+      "label": "PNG model"
+    },
+    "local_cape": {
+      "label": "Local cape"
+    }
+  },
+  "Backtrack": {
+    "mode": {
+      "label": "Mode"
+    },
+    "delay": {
+      "label": "Delay",
+      "format": "%.0f ms"
+    },
+    "combo_threshold": {
+      "label": "Combo threshold",
+      "format": "%.0f hits"
+    },
+    "stop_on_local_damage": {
+      "label": "Stop on local damage"
+    },
+    "lerp_divisor": {
+      "label": "Lerp divisor",
+      "format": "%.2f"
+    },
+    "render_server_record": {
+      "label": "Render server record"
+    },
+    "box_background": {
+      "label": "Box background"
+    },
+    "box_outlines": {
+      "label": "Box outlines"
+    }
+  }
+}

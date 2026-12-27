@@ -1,0 +1,1199 @@
+{
+  "schema": "explicit-initial-configuration-v1",
+  "policy": "Documented defaults where explicit; otherwise imported recovered saved configuration. Values are caller inputs, not inferred original factory defaults. Empty lists are explicit fresh user lists.",
+  "modules": {
+    "Strafe Helper": {}, "Streamer Mode": {},
+    "Click Sound": {"sound": {"value": "Default", "basis": "local_extension_default"}, "fast_place": {"value": false, "basis": "local_extension_default"}},
+    "Combo Counter": {"height_offset": {"value": 0.5, "basis": "local_extension_default"}, "size": {"value": 100, "basis": "local_extension_default"}, "combo_timeout": {"value": 1300, "basis": "local_extension_default"}},
+    "Auto Block": {
+      "mode": {"value":"Active","basis":"local_extension_default"},
+      "require_right_click": {"value":false,"basis":"local_extension_default"},
+      "block_min": {"value":10,"basis":"local_extension_default"},
+      "block_max": {"value":50,"basis":"local_extension_default"},
+      "chance": {"value":100,"basis":"local_extension_default"}
+    },
+    "Hit Particles": {"amount": {"value": 12, "basis": "local_extension_default"}},
+    "Aim Assist": {
+      "mode": {
+        "value": "Regular",
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.mode.saved_observation",
+        "factory_default_proved": false
+      },
+      "hor_speed": {
+        "value": 15,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.hor_speed.saved_observation",
+        "factory_default_proved": false
+      },
+      "ver_speed": {
+        "value": 0,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.ver_speed.saved_observation",
+        "factory_default_proved": false
+      },
+      "lock_on_vertical": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.lock_on_vertical.saved_observation",
+        "factory_default_proved": false
+      },
+      "silent_move_correct": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.silent_move_correct.saved_observation",
+        "factory_default_proved": false
+      },
+      "silent_ignore_manual_aim": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.silent_ignore_manual_aim.saved_observation",
+        "factory_default_proved": false
+      },
+      "predict": {
+        "value": 0,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.predict.saved_observation",
+        "factory_default_proved": false
+      },
+      "aim_randomization": {
+        "value": 0.5,
+        "basis": "official_documented_default",
+        "source": "upstream module documentation",
+        "factory_default_proved": true
+      },
+      "hor_hitbox_correct": {
+        "value": 0,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.hor_hitbox_correct.saved_observation",
+        "factory_default_proved": false
+      },
+      "ver_hitbox_correct": {
+        "value": 1,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.ver_hitbox_correct.saved_observation",
+        "factory_default_proved": false
+      },
+      "mode_target": {
+        "value": "Single",
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.mode_target.saved_observation",
+        "factory_default_proved": false
+      },
+      "sort_by": {
+        "value": "Distance",
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.sort_by.saved_observation",
+        "factory_default_proved": false
+      },
+      "allow_exceed_fov": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.allow_exceed_fov.saved_observation",
+        "factory_default_proved": false
+      },
+      "range": {
+        "value": {
+          "min": 1,
+          "max": 4
+        },
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.range.saved_observation",
+        "factory_default_proved": false
+      },
+      "fov": {
+        "value": {
+          "min": 4,
+          "max": 60
+        },
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.fov.saved_observation",
+        "factory_default_proved": false
+      },
+      "require_sprint": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.require_sprint.saved_observation",
+        "factory_default_proved": false
+      },
+      "require_mouse_pressed": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "require_mouse_moved": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.require_mouse_moved.saved_observation",
+        "factory_default_proved": false
+      },
+      "disable_on_block_break": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.disable_on_block_break.saved_observation",
+        "factory_default_proved": false
+      },
+      "require_weapon": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "ignore_invis": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.ignore_invis.saved_observation",
+        "factory_default_proved": false
+      },
+      "require_line_of_sight": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Aim Assist.require_line_of_sight.saved_observation",
+        "factory_default_proved": false
+      }
+    },
+    "Auto Clicker": {
+      "trigger_reaction": {"value":3,"basis":"local_extension_default"},
+      "trigger_crits": {"value":"Off","basis":"local_extension_default"},
+      "trigger_hold_attack": {"value":false,"basis":"local_extension_default"},
+      "trigger_players": {"value":true,"basis":"local_extension_default"},
+      "trigger_hostiles": {"value":false,"basis":"local_extension_default"},
+      "trigger_invisible": {"value":false,"basis":"local_extension_default"},
+      "trigger_weapons_only": {"value":true,"basis":"local_extension_default"},
+      "pattern": {
+        "value": "Jitter",
+        "basis": "official_documented_default",
+        "source": "upstream module documentation",
+        "factory_default_proved": true
+      },
+      "target_cps": {
+        "value": 12,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Clicker.target_cps.saved_observation",
+        "factory_default_proved": false
+      },
+      "randomize_cps": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Clicker.randomize_cps.saved_observation",
+        "factory_default_proved": false
+      },
+      "exhaust": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Clicker.exhaust.saved_observation",
+        "factory_default_proved": false
+      },
+      "allow_block_break": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Clicker.allow_block_break.saved_observation",
+        "factory_default_proved": false
+      },
+      "allow_inventory": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Clicker.allow_inventory.saved_observation",
+        "factory_default_proved": false
+      },
+      "inventory_randomize": {
+        "value": true,
+        "basis": "official_documented_default",
+        "source": "upstream module documentation",
+        "factory_default_proved": true
+      },
+      "require_weapon": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "require_not_using_item": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      }
+    },
+    "Bridge Assist": {
+      "edge_offset": {
+        "value": 0.20000000298023224,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Bridge Assist.edge_offset.saved_observation",
+        "factory_default_proved": false
+      },
+      "unsneak_delay": {
+        "value": 3,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Bridge Assist.unsneak_delay.saved_observation",
+        "factory_default_proved": false
+      },
+      "select_blocks": {
+        "value": "On depletion",
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Bridge Assist.select_blocks.saved_observation",
+        "factory_default_proved": false
+      },
+      "randomize": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Bridge Assist.randomize.saved_observation",
+        "factory_default_proved": false
+      },
+      "sneak_on_jump": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Bridge Assist.sneak_on_jump.saved_observation",
+        "factory_default_proved": false
+      },
+      "avoid_double_sneak": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Bridge Assist.avoid_double_sneak.saved_observation",
+        "factory_default_proved": false
+      },
+      "require_sneak": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Bridge Assist.require_sneak.saved_observation",
+        "factory_default_proved": false
+      },
+      "require_holding_blocks": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Bridge Assist.require_holding_blocks.saved_observation",
+        "factory_default_proved": false
+      },
+      "require_looking_down": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Bridge Assist.require_looking_down.saved_observation",
+        "factory_default_proved": false
+      },
+      "require_not_forward": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Bridge Assist.require_not_forward.saved_observation",
+        "factory_default_proved": false
+      }
+    },
+    "Player ESP": {
+      "mode": {
+        "value": "2D",
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Player ESP.mode.saved_observation",
+        "factory_default_proved": false
+      },
+      "range": {
+        "value": 150,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Player ESP.range.saved_observation",
+        "factory_default_proved": false
+      },
+      "hide_bots": {
+        "value": false,
+        "basis": "project_visual_default",
+        "factory_default_proved": false
+      },
+      "hide_friendlies": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Player ESP.hide_friendlies.saved_observation",
+        "factory_default_proved": false
+      },
+      "color_mode": {
+        "value": "Automatic",
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Player ESP.color_mode.saved_observation",
+        "factory_default_proved": false
+      },
+      "color_enemies": {
+        "value": {
+          "r": 1,
+          "g": 0,
+          "b": 0
+        },
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Player ESP.color_enemies.saved_observation",
+        "factory_default_proved": false
+      },
+      "color_friendlies": {
+        "value": {
+          "r": 0,
+          "g": 1,
+          "b": 0
+        },
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Player ESP.color_friendlies.saved_observation",
+        "factory_default_proved": false
+      },
+      "override_target_color": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Player ESP.override_target_color.saved_observation",
+        "factory_default_proved": false
+      },
+      "color_target": {
+        "value": {
+          "r": 1,
+          "g": 1,
+          "b": 0
+        },
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Player ESP.color_target.saved_observation",
+        "factory_default_proved": false
+      },
+      "line_width": {
+        "value": 1,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Player ESP.line_width.saved_observation",
+        "factory_default_proved": false
+      },
+      "hurt_effect": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Player ESP.hurt_effect.saved_observation",
+        "factory_default_proved": false
+      },
+      "filled": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Player ESP.filled.saved_observation",
+        "factory_default_proved": false
+      },
+      "show_2d_box": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Player ESP.show_2d_box.saved_observation",
+        "factory_default_proved": false
+      },
+      "show_health_bar": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Player ESP.show_health_bar.saved_observation",
+        "factory_default_proved": false
+      },
+      "chams": {
+        "value": false,
+        "basis": "project_visual_default",
+        "factory_default_proved": false
+      }
+    },
+    "Right Clicker": {
+      "max_cps": {
+        "value": 20,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Right Clicker.max_cps.saved_observation",
+        "factory_default_proved": false
+      },
+      "activate_delay": {
+        "value": 0,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Right Clicker.activate_delay.saved_observation",
+        "factory_default_proved": false
+      },
+      "placement_assist": {
+        "value": true,
+        "basis": "project_default",
+        "factory_default_proved": false
+      }
+    },
+    "Velocity": {
+      "jump_tick": {"value": 1, "basis": "local_extension_default"},
+      "min_horizontal_kb": {"value": 0, "basis": "local_extension_default"},
+      "jump_chance": {
+        "value": 100,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "require_sprinting_jump": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "require_target": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "require_mouse": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "require_forward": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "require_weapon": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      }
+    },
+    "Anti Bot": {
+      "invalid_uuid": {
+        "value": "Stationary only",
+        "basis": "official_documented_default",
+        "source": "upstream module documentation",
+        "factory_default_proved": true
+      },
+      "invalid_username": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Anti Bot.invalid_username.saved_observation",
+        "factory_default_proved": false
+      },
+      "always_invis": {
+        "value": true,
+        "basis": "official_documented_default",
+        "source": "upstream module documentation",
+        "factory_default_proved": true
+      },
+      "always_stationary": {
+        "value": true,
+        "basis": "official_documented_default",
+        "source": "upstream module documentation",
+        "factory_default_proved": true
+      },
+      "sleeping": {
+        "value": true,
+        "basis": "official_documented_default",
+        "source": "upstream module documentation",
+        "factory_default_proved": true
+      },
+      "min_age": {
+        "value": 0,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Anti Bot.min_age.saved_observation",
+        "factory_default_proved": false
+      }
+    },
+    "Teams": {
+      "match_armor": {
+        "value": true,
+        "basis": "implementation_default",
+        "source": "TeamsModule",
+        "factory_default_proved": false
+      },
+      "match_scoreboard": {
+        "value": true,
+        "basis": "implementation_default",
+        "source": "TeamsModule",
+        "factory_default_proved": false
+      },
+      "match_self_color": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Teams.match_self_color.saved_observation",
+        "factory_default_proved": false
+      },
+      "team_colors": {
+        "value": [],
+        "basis": "explicit_caller_empty_list",
+        "source": "Fresh configuration supplies an empty user list; original list contents are absent.",
+        "factory_default_proved": false
+      }
+    },
+    "GUI": {
+      "streamproof": {
+        "value": false,
+        "basis": "local_extension_default"
+      },
+      "scale": {
+        "value": "Medium (100%)",
+        "basis": "preserved_GUI_caller_appearance_policy",
+        "source": "upstream module documentation",
+        "factory_default_proved": false
+      },
+      "ui_size": {
+        "value": 100,
+        "basis": "local_extension_default"
+      },
+      "accent_color": {
+        "value": {
+          "r": 1.0,
+          "g": 0.5058824,
+          "b": 0.8470588
+        },
+        "basis": "local_extension_default"
+      },
+      "allow_input": {
+        "value": false,
+        "basis": "local_extension_default"
+      },
+      "wide": {
+        "value": false,
+        "basis": "local_extension_default"
+      }
+    },
+    "Blink": {
+      "direction": {
+        "value": "Out",
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Blink.direction.saved_observation",
+        "factory_default_proved": false
+      },
+      "max_duration": {
+        "value": 100,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Blink.max_duration.saved_observation",
+        "factory_default_proved": false
+      },
+      "disable_on_attack": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Blink.disable_on_attack.saved_observation",
+        "factory_default_proved": false
+      },
+      "disable_on_block_interact": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Blink.disable_on_block_interact.saved_observation",
+        "factory_default_proved": false
+      },
+      "disable_on_block_dig": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Blink.disable_on_block_dig.saved_observation",
+        "factory_default_proved": false
+      }
+    },
+    "Notifications": {
+      "notification_position": {"value":"Top left","basis":"local_extension_default"},
+      "notification_color": {"value":{"r":0.94,"g":0.73,"b":0.89},"basis":"local_extension_default"},
+      "hide_ingame": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Notifications.hide_ingame.saved_observation",
+        "factory_default_proved": false
+      },
+      "hide_hold_notifs": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Notifications.hide_hold_notifs.saved_observation",
+        "factory_default_proved": false
+      },
+      "hide_bind_only": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Notifications.hide_bind_only.saved_observation",
+        "factory_default_proved": false
+      },
+      "show_combat": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Notifications.show_combat.saved_observation",
+        "factory_default_proved": false
+      },
+      "show_move": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Notifications.show_move.saved_observation",
+        "factory_default_proved": false
+      },
+      "show_block": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Notifications.show_block.saved_observation",
+        "factory_default_proved": false
+      },
+      "show_visual": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Notifications.show_visual.saved_observation",
+        "factory_default_proved": false
+      },
+      "show_utility": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Notifications.show_utility.saved_observation",
+        "factory_default_proved": false
+      }
+    },
+    "No Jump Delay": {},
+    "Sprint": {
+      "vanilla_movement": {"value": false, "basis": "project_default"},
+      "while_using_item": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Sprint.while_using_item.saved_observation",
+        "factory_default_proved": false
+      },
+      "while_backwards": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Sprint.while_backwards.saved_observation",
+        "factory_default_proved": false
+      },
+      "while_sideways": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Sprint.while_sideways.saved_observation",
+        "factory_default_proved": false
+      },
+      "while_in_gui": {
+        "value": false,
+        "basis": "official_documented_default",
+        "source": "upstream module documentation",
+        "factory_default_proved": true
+      }
+    },
+    "Free Look": {"silent_aim":{"value":false,"basis":"project_default"},
+      "target_perspective": {
+        "value": "Third person",
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Free Look.target_perspective.saved_observation",
+        "factory_default_proved": false
+      }
+    },
+    "Auto Tool": {
+      "activation_time": {
+        "value": 3,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Tool.activation_time.saved_observation",
+        "factory_default_proved": false
+      },
+      "switch_back": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Tool.switch_back.saved_observation",
+        "factory_default_proved": false
+      },
+      "allow_using_sword": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Tool.allow_using_sword.saved_observation",
+        "factory_default_proved": false
+      },
+      "allow_using_tools": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Tool.allow_using_tools.saved_observation",
+        "factory_default_proved": false
+      },
+      "allow_using_fists": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Tool.allow_using_fists.saved_observation",
+        "factory_default_proved": false
+      },
+      "allow_using_other": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Tool.allow_using_other.saved_observation",
+        "factory_default_proved": false
+      },
+      "require_sneak": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Tool.require_sneak.saved_observation",
+        "factory_default_proved": false
+      },
+      "restrict_allowed_blocks": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Tool.restrict_allowed_blocks.saved_observation",
+        "factory_default_proved": false
+      },
+      "allowed_blocks": {
+        "value": [],
+        "basis": "explicit_caller_empty_list",
+        "source": "Fresh configuration supplies an empty user list; original list contents are absent.",
+        "factory_default_proved": false
+      }
+    },
+    "Hit Select": {
+      "mode": {
+        "value": "Burst",
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "cancel_rate": {
+        "value": 0.800000011920929,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Hit Select.cancel_rate.saved_observation",
+        "factory_default_proved": false
+      },
+      "cancel_rate_air": {
+        "value": 0.4000000059604645,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Hit Select.cancel_rate_air.saved_observation",
+        "factory_default_proved": false
+      },
+      "pause_dur": {
+        "value": 10,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Hit Select.pause_dur.saved_observation",
+        "factory_default_proved": false
+      },
+      "wait_for_damage_dur": {
+        "value": 0,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Hit Select.wait_for_damage_dur.saved_observation",
+        "factory_default_proved": false
+      },
+      "trades_delay": {
+        "value": 0,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Hit Select.trades_delay.saved_observation",
+        "factory_default_proved": false
+      },
+      "use_server_time": {
+        "value": false,
+        "basis": "official_documented_default",
+        "source": "upstream module documentation",
+        "factory_default_proved": true
+      },
+      "fake_swing": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Hit Select.fake_swing.saved_observation",
+        "factory_default_proved": false
+      },
+      "crits_allow_reduce": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Hit Select.crits_allow_reduce.saved_observation",
+        "factory_default_proved": false
+      },
+      "require_damage": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Hit Select.require_damage.saved_observation",
+        "factory_default_proved": false
+      },
+      "require_sprint": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "require_weapon": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "counter_delay": {
+        "value": 1,
+        "basis": "project_default",
+        "factory_default_proved": false
+      },
+      "counter_wait": {
+        "value": 4,
+        "basis": "project_default",
+        "factory_default_proved": false
+      }
+    },
+    "Weapons": {
+      "1": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.1.saved_observation",
+        "factory_default_proved": false
+      },
+      "2": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.2.saved_observation",
+        "factory_default_proved": false
+      },
+      "3": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.3.saved_observation",
+        "factory_default_proved": false
+      },
+      "4": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.4.saved_observation",
+        "factory_default_proved": false
+      },
+      "5": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.5.saved_observation",
+        "factory_default_proved": false
+      },
+      "6": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.6.saved_observation",
+        "factory_default_proved": false
+      },
+      "7": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.7.saved_observation",
+        "factory_default_proved": false
+      },
+      "8": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.8.saved_observation",
+        "factory_default_proved": false
+      },
+      "9": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.9.saved_observation",
+        "factory_default_proved": false
+      },
+      "fist": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.fist.saved_observation",
+        "factory_default_proved": false
+      },
+      "swords": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.swords.saved_observation",
+        "factory_default_proved": false
+      },
+      "axes": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.axes.saved_observation",
+        "factory_default_proved": false
+      },
+      "extra_items": {
+        "value": [],
+        "basis": "explicit_caller_empty_list",
+        "source": "Fresh configuration supplies an empty user list; original list contents are absent.",
+        "factory_default_proved": false
+      },
+      "enchant_sharpness": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.enchant_sharpness.saved_observation",
+        "factory_default_proved": false
+      },
+      "enchant_knockback": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.enchant_knockback.saved_observation",
+        "factory_default_proved": false
+      },
+      "enchant_fire_aspect": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Weapons.enchant_fire_aspect.saved_observation",
+        "factory_default_proved": false
+      }
+    },
+    "Sprint Reset": {"manual_style":{"value":"WTap","basis":"project_default"},"technique_key":{"value":"NONE","basis":"project_default"},"traditional_ticks":{"value":2,"basis":"project_default"},
+      "s_tap_require_ws":{"value":false,"basis":"project_default"},
+      "configuration": {"value":"Automatic","basis":"project_default"},
+      "s_tap_ticks": {"value":2,"basis":"project_default"},
+      "direct_s_tap_ticks": {"value":1,"basis":"project_default"},
+      "spacing_distance": {"value": 2.8, "basis": "project_default"},
+      "mode": {
+        "value": "WTap",
+        "basis": "project_default",
+        "factory_default_proved": false
+      },
+      "delay": {
+        "value": 4,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "duration": {
+        "value": 2,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "randomize": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "wait_for_damage": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "require_weapon": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "factory_default_proved": false
+      },
+      "adaptive_spacing": {
+        "value": false,
+        "basis": "project_default",
+        "factory_default_proved": false
+      },
+      "s_tap_followup": {
+        "value": false,
+        "basis": "project_default",
+        "factory_default_proved": false
+      }
+    },
+    "No Hit Delay": {
+      "mode": {
+        "value": "Regular",
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: No Hit Delay.mode.saved_observation",
+        "factory_default_proved": false
+      }
+    },
+    "Indicators": {
+      "scale": {
+        "value": 2,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Indicators.scale.saved_observation",
+        "factory_default_proved": false
+      },
+      "radius": {
+        "value": 50,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Indicators.radius.saved_observation",
+        "factory_default_proved": false
+      },
+      "show_arrow": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Indicators.show_arrow.saved_observation",
+        "factory_default_proved": false
+      },
+      "show_fireball": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Indicators.show_fireball.saved_observation",
+        "factory_default_proved": false
+      },
+      "show_pearl": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Indicators.show_pearl.saved_observation",
+        "factory_default_proved": false
+      },
+      "require_coming_closer": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Indicators.require_coming_closer.saved_observation",
+        "factory_default_proved": false
+      }
+    },
+    "Block ESP": {
+      "range": {
+        "value": 2,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Block ESP.range.saved_observation",
+        "factory_default_proved": false
+      },
+      "allowed_blocks": {
+        "value": [],
+        "basis": "explicit_caller_empty_list",
+        "source": "Fresh configuration supplies an empty user list; original list contents are absent.",
+        "factory_default_proved": false
+      },
+      "should_limit_block_render": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Block ESP.should_limit_block_render.saved_observation",
+        "factory_default_proved": false
+      },
+      "block_render_limit": {
+        "value": 100,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Block ESP.block_render_limit.saved_observation",
+        "factory_default_proved": false
+      },
+      "line_width": {
+        "value": 1,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Block ESP.line_width.saved_observation",
+        "factory_default_proved": false
+      }
+    },
+    "No Hurt Cam": {},
+    "Instant Stop": {},
+    "Anti Debuff": {
+      "blindness": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Anti Debuff.blindness.saved_observation",
+        "factory_default_proved": false
+      },
+      "nausea": {
+        "value": true,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Anti Debuff.nausea.saved_observation",
+        "factory_default_proved": false
+      }
+    },
+    "Auto Weapon": {
+      "activation_time": {
+        "value": 2,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Weapon.activation_time.saved_observation",
+        "factory_default_proved": false
+      },
+      "require_mouse_pressed": {
+        "value": false,
+        "basis": "imported_saved_configuration_observation",
+        "source": "MetadataCatalog.json: Auto Weapon.require_mouse_pressed.saved_observation",
+        "factory_default_proved": false
+      }
+    },
+    "Fullbright": {
+      "brightness": {
+        "value": 16,
+        "basis": "local_extension_default"
+      }
+    },
+    "Block Overlay": {
+      "filled": {
+        "value": true,
+        "basis": "local_extension_default"
+      },
+      "color": {
+        "value": {
+          "r": 1,
+          "g": 0.5058823529411764,
+          "b": 0.8470588235294118
+        },
+        "basis": "local_extension_default"
+      },
+      "opacity": {
+        "value": 0.18,
+        "basis": "local_extension_default"
+      },
+      "line_width": {
+        "value": 2,
+        "basis": "local_extension_default"
+      }
+    },
+    "Keystrokes": {
+      "x": {
+        "value": 2,
+        "basis": "local_extension_default"
+      },
+      "y": {
+        "value": 50,
+        "basis": "local_extension_default"
+      },
+      "scale": {
+        "value": 1,
+        "basis": "local_extension_default"
+      },
+      "opacity": {
+        "value": 0.85,
+        "basis": "local_extension_default"
+      },
+      "show_cps": {
+        "value": true,
+        "basis": "local_extension_default"
+      },
+      "accent": {
+        "value": {
+          "r": 1,
+          "g": 0.5058823529411764,
+          "b": 0.8470588235294118
+        },
+        "basis": "local_extension_default"
+      }
+    },
+    "FPS Boost": {
+      "disable_particles": {
+        "value": true,
+        "basis": "local_extension_default"
+      },
+      "disable_weather": {
+        "value": true,
+        "basis": "local_extension_default"
+      },
+      "disable_break_animation": {
+        "value": false,
+        "basis": "local_extension_default"
+      },
+      "reduce_entities": {
+        "value": true,
+        "basis": "local_extension_default"
+      },
+      "entity_distance": {
+        "value": 64,
+        "basis": "local_extension_default"
+      },
+      "limit_block_entities": {
+        "value": true,
+        "basis": "local_extension_default"
+      },
+      "block_entity_distance": {
+        "value": 32,
+        "basis": "local_extension_default"
+      },
+      "disable_fog": {
+        "value": false,
+        "basis": "local_extension_default"
+      }
+    },
+    "Skin Changer": {
+      "body_model": {
+        "value": "Auto",
+        "basis": "local_extension_default"
+      },
+      "source": {
+        "value": "Steve",
+        "basis": "local_extension_default"
+      },
+      "player_name": {
+        "value": "",
+        "basis": "local_extension_default"
+      },
+      "png_path": {
+        "value": "",
+        "basis": "local_extension_default"
+      },
+      "model": {
+        "value": "Classic",
+        "basis": "local_extension_default"
+      },
+      "local_cape": {
+        "value": true,
+        "basis": "local_extension_default"
+      }
+    },
+    "Backtrack": {
+      "mode": {
+        "value": "Normal",
+        "basis": "local_extension_default"
+      },
+      "delay": {
+        "value": 50,
+        "basis": "local_extension_default"
+      },
+      "combo_threshold": {
+        "value": 2,
+        "basis": "local_extension_default"
+      },
+      "stop_on_local_damage": {
+        "value": true,
+        "basis": "local_extension_default"
+      },
+      "lerp_divisor": {
+        "value": 0.01,
+        "basis": "local_extension_default"
+      },
+      "render_server_record": {
+        "value": true,
+        "basis": "local_extension_default"
+      },
+      "box_background": {
+        "value": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0
+        },
+        "basis": "local_extension_default"
+      },
+      "box_outlines": {
+        "value": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0
+        },
+        "basis": "local_extension_default"
+      }
+    }
+  }
+}

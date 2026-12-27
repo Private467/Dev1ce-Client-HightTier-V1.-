@@ -1,0 +1,352 @@
+[
+  {
+    "module": "Aim Assist",
+    "callback": "0x2bf00",
+    "formats": [
+      {
+        "rva": "0x15031e",
+        "value": "%s"
+      }
+    ],
+    "settings": [
+      "mode"
+    ],
+    "multipliers": [],
+    "instructions": [
+      "2bf00 push rbp",
+      "2bf01 sub rsp, 0x20",
+      "2bf05 lea rbp, [rsp + 0x20]",
+      "2bf0a mov eax, dword ptr [rip + 0x2bd110]",
+      "2bf10 lea rdx, [rip + 0x2bd0b9]",
+      "2bf17 mov r9, qword ptr [rdx + rax*8]",
+      "2bf1b lea r8, [rip + 0x1243fc]",
+      "2bf22 mov edx, 0x20",
+      "2bf27 call 0xab710",
+      "2bf2c nop ",
+      "2bf2d add rsp, 0x20",
+      "2bf31 pop rbp",
+      "2bf32 ret "
+    ],
+    "choice": "mode",
+    "label_table": "0x2e8fd0",
+    "labels": [
+      "Regular",
+      "Linear",
+      "Lock-on",
+      "Silent"
+    ]
+  },
+  {
+    "module": "Auto Clicker",
+    "callback": "0x2d370",
+    "formats": [
+      {
+        "rva": "0x15059a",
+        "value": "%s"
+      }
+    ],
+    "settings": [
+      "pattern"
+    ],
+    "multipliers": [],
+    "instructions": [
+      "2d370 push rbp",
+      "2d371 sub rsp, 0x20",
+      "2d375 lea rbp, [rsp + 0x20]",
+      "2d37a mov eax, dword ptr [rip + 0x2bc300]",
+      "2d380 lea rdx, [rip + 0x2bc2b9]",
+      "2d387 mov r9, qword ptr [rdx + rax*8]",
+      "2d38b lea r8, [rip + 0x123208]",
+      "2d392 mov edx, 0x20",
+      "2d397 call 0xab710",
+      "2d39c nop ",
+      "2d39d add rsp, 0x20",
+      "2d3a1 pop rbp",
+      "2d3a2 ret "
+    ],
+    "choice": "pattern",
+    "label_table": "0x2e9640",
+    "labels": [
+      "Jitter",
+      "Butterfly"
+    ]
+  },
+  {
+    "module": "Player ESP",
+    "callback": "0x2f9f0",
+    "formats": [
+      {
+        "rva": "0x150c8e",
+        "value": "%s"
+      }
+    ],
+    "settings": [
+      "mode"
+    ],
+    "multipliers": [],
+    "instructions": [
+      "2f9f0 push rbp",
+      "2f9f1 sub rsp, 0x20",
+      "2f9f5 lea rbp, [rsp + 0x20]",
+      "2f9fa mov eax, dword ptr [rip + 0x2ba710]",
+      "2fa00 lea rdx, [rip + 0x2ba6c9]",
+      "2fa07 mov r9, qword ptr [rdx + rax*8]",
+      "2fa0b lea r8, [rip + 0x12127c]",
+      "2fa12 mov edx, 0x20",
+      "2fa17 call 0xab710",
+      "2fa1c nop ",
+      "2fa1d add rsp, 0x20",
+      "2fa21 pop rbp",
+      "2fa22 ret "
+    ],
+    "choice": "mode",
+    "label_table": "0x2ea0d0",
+    "labels": [
+      "2D",
+      "3D"
+    ]
+  },
+  {
+    "module": "Right Clicker",
+    "callback": "0x2ff70",
+    "formats": [
+      {
+        "rva": "0x150d7b",
+        "value": "%.1f"
+      }
+    ],
+    "settings": [
+      "max_cps"
+    ],
+    "multipliers": [],
+    "instructions": [
+      "2ff70 push rbp",
+      "2ff71 sub rsp, 0x20",
+      "2ff75 lea rbp, [rsp + 0x20]",
+      "2ff7a movss xmm0, dword ptr [rip + 0x2ba58e]",
+      "2ff82 cvtss2sd xmm3, xmm0",
+      "2ff86 lea r8, [rip + 0x120dee]",
+      "2ff8d mov edx, 0x20",
+      "2ff92 movq r9, xmm3",
+      "2ff97 call 0xab710",
+      "2ff9c nop ",
+      "2ff9d add rsp, 0x20",
+      "2ffa1 pop rbp",
+      "2ffa2 ret "
+    ]
+  },
+  {
+    "module": "Velocity",
+    "callback": "0x30be0",
+    "formats": [
+      {
+        "rva": "0x1510c5",
+        "value": "%s"
+      },
+      {
+        "rva": "0x150f6c",
+        "value": "%.0f%%"
+      }
+    ],
+    "settings": [
+      "mode",
+      "reduce_amount"
+    ],
+    "multipliers": [
+      {
+        "rva": "0x150ea0",
+        "bits": "0x42c80000"
+      }
+    ],
+    "instructions": [
+      "30be0 push rbp",
+      "30be1 sub rsp, 0x20",
+      "30be5 lea rbp, [rsp + 0x20]",
+      "30bea mov eax, dword ptr [rip + 0x2b9e60]",
+      "30bf0 test rax, rax",
+      "30bf3 je 0x30c13",
+      "30bf5 lea rdx, [rip + 0x2b9e04]",
+      "30bfc mov r9, qword ptr [rdx + rax*8]",
+      "30c00 lea r8, [rip + 0x1204be]",
+      "30c07 mov edx, 0x20",
+      "30c0c call 0xab710",
+      "30c11 jmp 0x30c3d",
+      "30c13 movss xmm0, dword ptr [rip + 0x2ba01d]",
+      "30c1b mulss xmm0, dword ptr [rip + 0x12027d]",
+      "30c23 cvtss2sd xmm3, xmm0",
+      "30c27 lea r8, [rip + 0x12033e]",
+      "30c2e mov edx, 0x20",
+      "30c33 movq r9, xmm3",
+      "30c38 call 0xab710",
+      "30c3d nop ",
+      "30c3e add rsp, 0x20",
+      "30c42 pop rbp",
+      "30c43 ret "
+    ],
+    "choice": "mode",
+    "label_table": "0x2eaa00",
+    "labels": [
+      "Regular",
+      "Jump",
+      "Reduce",
+      "Ignore"
+    ]
+  },
+  {
+    "module": "Blink",
+    "callback": "0x33950",
+    "formats": [
+      {
+        "rva": "0x151a58",
+        "value": "%s"
+      }
+    ],
+    "settings": [
+      "direction"
+    ],
+    "multipliers": [],
+    "instructions": [
+      "33950 push rbp",
+      "33951 sub rsp, 0x20",
+      "33955 lea rbp, [rsp + 0x20]",
+      "3395a mov eax, dword ptr [rip + 0x2b8f58]",
+      "33960 lea rdx, [rip + 0x2b8f09]",
+      "33967 mov r9, qword ptr [rdx + rax*8]",
+      "3396b lea r8, [rip + 0x11e0e6]",
+      "33972 mov edx, 0x20",
+      "33977 call 0xab710",
+      "3397c nop ",
+      "3397d add rsp, 0x20",
+      "33981 pop rbp",
+      "33982 ret "
+    ],
+    "choice": "direction",
+    "label_table": "0x2ec870",
+    "labels": [
+      "In",
+      "Out",
+      "Both"
+    ]
+  },
+  {
+    "module": "Hit Select",
+    "callback": "0x37e10",
+    "formats": [
+      {
+        "rva": "0x1528f0",
+        "value": "%s"
+      }
+    ],
+    "settings": [
+      "mode"
+    ],
+    "multipliers": [],
+    "instructions": [
+      "37e10 push rbp",
+      "37e11 sub rsp, 0x20",
+      "37e15 lea rbp, [rsp + 0x20]",
+      "37e1a mov eax, dword ptr [rip + 0x2b6a80]",
+      "37e20 lea rdx, [rip + 0x2b6a39]",
+      "37e27 mov r9, qword ptr [rdx + rax*8]",
+      "37e2b lea r8, [rip + 0x11aabe]",
+      "37e32 mov edx, 0x20",
+      "37e37 call 0xab710",
+      "37e3c nop ",
+      "37e3d add rsp, 0x20",
+      "37e41 pop rbp",
+      "37e42 ret "
+    ],
+    "choice": "mode",
+    "label_table": "0x2ee860",
+    "labels": [
+      "Burst",
+      "Criticals"
+    ]
+  },
+  {
+    "module": "Sprint Reset",
+    "callback": "0x3b110",
+    "formats": [
+      {
+        "rva": "0x15316f",
+        "value": "%s"
+      }
+    ],
+    "settings": [
+      "mode"
+    ],
+    "multipliers": [],
+    "instructions": [
+      "3b110 push rbp",
+      "3b111 sub rsp, 0x20",
+      "3b115 lea rbp, [rsp + 0x20]",
+      "3b11a mov eax, dword ptr [rip + 0x2b4e38]",
+      "3b120 lea rdx, [rip + 0x2b4de9]",
+      "3b127 mov r9, qword ptr [rdx + rax*8]",
+      "3b12b lea r8, [rip + 0x11803d]",
+      "3b132 mov edx, 0x20",
+      "3b137 call 0xab710",
+      "3b13c nop ",
+      "3b13d add rsp, 0x20",
+      "3b141 pop rbp",
+      "3b142 ret "
+    ],
+    "choice": "mode",
+    "label_table": "0x2eff10",
+    "labels": [
+      "WTap",
+      "Sneak",
+      "NoStop"
+    ]
+  },
+  {
+    "module": "No Hit Delay",
+    "callback": "0x3e690",
+    "formats": [
+      {
+        "rva": "0x153eed",
+        "value": "%s"
+      }
+    ],
+    "settings": [
+      "mode"
+    ],
+    "multipliers": [],
+    "instructions": [
+      "3e690 push rbp",
+      "3e691 sub rsp, 0x20",
+      "3e695 lea rbp, [rsp + 0x20]",
+      "3e69a mov eax, dword ptr [rip + 0x2b2720]",
+      "3e6a0 lea rdx, [rip + 0x2b26d9]",
+      "3e6a7 mov r9, qword ptr [rdx + rax*8]",
+      "3e6ab lea r8, [rip + 0x11583b]",
+      "3e6b2 mov edx, 0x20",
+      "3e6b7 call 0xab710",
+      "3e6bc nop ",
+      "3e6bd add rsp, 0x20",
+      "3e6c1 pop rbp",
+      "3e6c2 ret "
+    ],
+    "choice": "mode",
+    "label_table": "0x2f0d80",
+    "labels": [
+      "Regular",
+      "Legit"
+    ]
+  },
+  {
+    "module": "Backtrack",
+    "formats": [
+      {
+        "value": "%s"
+      }
+    ],
+    "settings": [
+      "mode"
+    ],
+    "labels": [
+      "Normal",
+      "Experimental A"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+# Build outputs
+build/
+out/
+dist/
+client/build/
+client/.gradle/
+native/payload/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+*.tmp
+*.bak

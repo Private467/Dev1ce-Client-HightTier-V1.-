@@ -1,0 +1,158 @@
+[
+  {
+    "module": "Aim Assist",
+    "descriptor": "0x2e8cc0",
+    "address": "0x2e8cd8",
+    "flags_observation": 0
+  },
+  {
+    "module": "Auto Clicker",
+    "descriptor": "0x2e9330",
+    "address": "0x2e9348",
+    "flags_observation": 0
+  },
+  {
+    "module": "Bridge Assist",
+    "descriptor": "0x2e9ac0",
+    "address": "0x2e9ad8",
+    "flags_observation": 0
+  },
+  {
+    "module": "Player ESP",
+    "descriptor": "0x2e9e80",
+    "address": "0x2e9e98",
+    "flags_observation": 0
+  },
+  {
+    "module": "Right Clicker",
+    "descriptor": "0x2ea2d0",
+    "address": "0x2ea2e8",
+    "flags_observation": 0
+  },
+  {
+    "module": "Velocity",
+    "descriptor": "0x2ea7f0",
+    "address": "0x2ea808",
+    "flags_observation": 0
+  },
+  {
+    "module": "Anti Bot",
+    "descriptor": "0x2eacd0",
+    "address": "0x2eace8",
+    "flags_observation": 0
+  },
+  {
+    "module": "Auto Block",
+    "descriptor": "0x2eaff8",
+    "address": "0x2eb010",
+    "flags_observation": 0
+  },
+  {
+    "module": "Teams",
+    "descriptor": "0x2eb400",
+    "address": "0x2eb418",
+    "flags_observation": 0
+  },
+  {
+    "module": "GUI",
+    "descriptor": "0x2eb740",
+    "address": "0x2eb758",
+    "flags_observation": 30
+  },
+  {
+    "module": "Blink",
+    "descriptor": "0x2ec600",
+    "address": "0x2ec618",
+    "flags_observation": 0
+  },
+  {
+    "module": "Notifications",
+    "descriptor": "0x2ed320",
+    "address": "0x2ed338",
+    "flags_observation": 7
+  },
+  {
+    "module": "No Jump Delay",
+    "descriptor": "0x2ed630",
+    "address": "0x2ed648",
+    "flags_observation": 0
+  },
+  {
+    "module": "Sprint",
+    "descriptor": "0x2ed840",
+    "address": "0x2ed858",
+    "flags_observation": 0
+  },
+  {
+    "module": "Free Look",
+    "descriptor": "0x2edef0",
+    "address": "0x2edf08",
+    "flags_observation": 0
+  },
+  {
+    "module": "Auto Tool",
+    "descriptor": "0x2ee158",
+    "address": "0x2ee170",
+    "flags_observation": 0
+  },
+  {
+    "module": "Hit Select",
+    "descriptor": "0x2ee4f0",
+    "address": "0x2ee508",
+    "flags_observation": 0
+  },
+  {
+    "module": "Weapons",
+    "descriptor": "0x2ee930",
+    "address": "0x2ee948",
+    "flags_observation": 7
+  },
+  {
+    "module": "Sprint Reset",
+    "descriptor": "0x2efd00",
+    "address": "0x2efd18",
+    "flags_observation": 0
+  },
+  {
+    "module": "No Hit Delay",
+    "descriptor": "0x2f0b70",
+    "address": "0x2f0b88",
+    "flags_observation": 0
+  },
+  {
+    "module": "Indicators",
+    "descriptor": "0x2f1440",
+    "address": "0x2f1458",
+    "flags_observation": 0
+  },
+  {
+    "module": "Block ESP",
+    "descriptor": "0x2f1740",
+    "address": "0x2f1758",
+    "flags_observation": 0
+  },
+  {
+    "module": "No Hurt Cam",
+    "descriptor": "0x2f22d8",
+    "address": "0x2f22f0",
+    "flags_observation": 0
+  },
+  {
+    "module": "Instant Stop",
+    "descriptor": "0x2f2a80",
+    "address": "0x2f2a98",
+    "flags_observation": 0
+  },
+  {
+    "module": "Anti Debuff",
+    "descriptor": "0x2f3860",
+    "address": "0x2f3878",
+    "flags_observation": 0
+  },
+  {
+    "module": "Auto Weapon",
+    "descriptor": "0x2f5af8",
+    "address": "0x2f5b10",
+    "flags_observation": 0
+  }
+]
